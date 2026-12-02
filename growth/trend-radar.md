@@ -352,3 +352,53 @@ SEMRush / Ahrefs 只在某个词被搜了**几周之后**才抓到它。对突�
 2. **UAE AED 1,000 免税 + 60 天退货新政**（11 月新规、直接改小卖家落地价模型、完美契合低 MOQ）→ **次优先**。
 3. **白五→国庆背靠背备货**（11/19 提报死线最紧、12/6 斋月海运死线接踵）→ 高优先 backup，注意与 §6/§7 白五旧文做时间线区分。
 4. 宠物降温与 AI 商品主数据表作长尾差异化 backup（热度体量待多源确认）。
+
+---
+
+## §11 · 2026-11-23（周一，自动化 WebSearch 生成）
+
+> 本轮实抓 6 组信号源：SASO/SABER 12/1 空调新强制标准+Q4 批次级核验（keerki 引中国商务部、10100 大数跨境、tradesichuan/ecertest）、noon 国际卖家规则 11/19 更新（ecomsellertool 多页交叉核验）、TikTok Shop 海湾仍未上线但「独立 App 谣言」再起（middleeastecom/z.media 10/26 核验、baoliba 11/9）、Snapchat 沙特社交电商体量（BeBran 引 Mordor、DataReportal、Publicis×Snapchat、paidmediaworld）、GCC 热卖品类（Accio 引 Mordor/GoDaddy、middleeastecom 引 cifnews）、中东海运旺季附加费+FTA（zjpeiyang、Presou、GCC 秘书处 10/25 多哈）。FTA 无新进展，仍「准备签署」，与 §9/§10 同源。
+
+### 一、本周热度信号（按新鲜度+多源验证排序）
+
+1. **【最新鲜·12/1 强制】沙特 SASO 2663:2025（小型窗机/分体）+ SASO 2874:2025（大容量）空调新标生效，能效从 EER 改为 SEER、强制 T1/T3 高温测试** — 不合规机型拿不到 SCoC 清关；旧标注册机型 12/1 后可能被拒。中国商务部引 SASO 通知，keerki 详述；叠加 Q4 SABER 批次级核验（10/1 起电子电器抽检率 8%→15%、玩具/低压/建材旧报告须 12/31 前换版、SCoC 绑定提单+批号）。多源、时效最紧、竞品几乎无中文 How-to → **本轮差异化最强合规信号**（§5–§10 写过冰箱 2892、ICT 3114、低压电器/门窗，从未覆盖空调 SEER/T1/T3）。
+2. **【新规·11/19 核验】noon 国际卖家入驻规则收紧：执照有效期须剩≥15 天、KSA 店每 SKU 须 12 位 HS+原产国、每单位独立条码、UAE 店可免沙特执照/VAT 自动开通 KSA** — noon Global 深圳中转仓（出单 72h 入仓、6–12 天到、平台代扣 VAT）是轻资产测款入口；佣金 5%–27%。ecomsellertool 核对 noon 四份官方文档（均 11/19）→ 前期从未写 noon 入驻流程，**全新平台 How-to 缺口**。
+3. **【物流·11/16 起】马士基对远东→中东征旺季附加费 PSS（达曼 40HQ $2,000/20GP $1,000），过霍尔木兹另加 $1,000/箱；SCoC 必须落地前出证、原产地证旧版手工盖章不收** — 吉达/达曼 40HQ 全包 $10,000–11,000 高位持稳，苏伊士运力分阶段恢复；11–12 月是沙特进口最强两月+斋月前订单集中。单源但可直接查船司公告，契合站点落地价测算差异化。
+4. **【社媒·体量大】Snapchat 成沙特社交电商主引擎：2600 万+ MAU、13–34 岁约 90% 覆盖、87% 服饰消费者用 AR 试穿辅助决策；沙特社交电商 2026 约 $558.7 亿（+19% YoY）** — 社交触发型品类（美妆/母婴/香氛/modest fashion）靠达人+AR+WhatsApp 闭环，非搜索驱动。多源（BeBran 引 Mordor/Publicis×Snapchat、DataReportal、paidmediaworld）→ 前期以 TikTok 为主，Snapchat 首次做主角。
+5. **【品类·数据化】noon 中国卖家四大赢家细分：保温饮具、感应夜灯（一款 30 天 7 万单）、家收纳、带阿语标签的低致敏美妆；GCC 香氛 2026 $42.2 亿、UAE 香水销量 +23% YoY** — 避开已被 SHEIN/Temu 占死的服装低价带。多源（middleeastecom 引 cifnews、Accio 引 Mordor）。
+6. **【人群·新洞察】沙特女性劳动参与率 2016 年 17%→2025 年 35%，催生职业装/通勤包/运动装「她需求」；阿联酋女性约占人口 30% 却影响 80% 购买决策** — 契合站点宝妈/女性创业者人设，前期未从人群切入。单源（大数跨境）但角度全新。
+7. **【纠偏·延续】TikTok Shop 在 KSA/UAE 仍无本地 checkout（10/26 双源核验），Q1 2027 沙特上线仍未官宣；11/9 起「TikTok Shop 独立 App 登陆海湾」谣言再起** — 与 §7–§10 同源，仅作辟谣背景，不单独立题。
+
+### 二、候选 How-to 选题（5 个）
+
+1. **How to Avoid a Rejected SCoC: Re-Check SASO 2663/2874 AC Models Before Saudi's December 1 Deadline (SEER, T1/T3, Batch Binding)**
+   - 为什么现在热：12/1 空调新标强制，能效从 EER 改 SEER、须 T1/T3 高温报告，旧标机型可能被拒，且 Q4 起 SCoC 绑定提单+批号、抽检率翻倍。
+   - 一手角度：用站点「找源头厂 + 核对注册证号/实验报告 + 验 GCC 版而非国行版 + 寄样实测高温 + 低 MOQ 试单」能力，给空调用小卖家一张发货前自查清单（型号注册名、T3  accredited 报告、SEER 测试、铭牌/阿语标识、12 位 HS、SCoC 落地前出证），附 12/1 与 12/31 换版时间表。
+   - 内链：`/category-home.html` · `/category-tech.html` · `/blog/saber-2026-saudi-buyers-playbook.html` · `/services/quality-inspection-china.html` · `/shipping/china-to-saudi-arabia.html`
+
+2. **How to Start Selling on noon from China in 2026: Shenzhen-Hub Test (NGS) to FBN Scale, Step by Step**
+   - 为什么现在热：noon 11/19 更新国际卖家规则（执照≥15 天有效期、每 SKU 12 位 HS+原产国、独立条码、UAE 店可免沙特执照/VAT 开 KSA），中介信息混乱。
+   - 一手角度：用站点「找货源 + 定制包装/阿语标签 + 寄样 + 低 MOQ」能力，给中国小卖家一份入驻资料清单 + NGS 深圳仓测款→连续 4 周动销再转 FBN 的别款路径，附佣金 5%–27%、SAR 30 以下别碰、 Bundle 不死磕低价的定价法。
+   - 内链：`/for-small-businesses.html` · `/services/custom-branding-packaging.html` · `/category-home.html` · `/blog/gulf-trends-2026-china-sourcing.html` · `/solutions.html`
+
+3. **How to Sell to Saudi Arabia's 26M Snapchat Shoppers Without TikTok Shop: AR-Ready Samples + WhatsApp Close**
+   - 为什么现在热：TikTok Shop 海湾仍无 checkout、独立 App 谣言再起；而 Snapchat 覆盖沙特 2600 万 MAU、87% 服饰消费者用 AR 试穿，社交电商 $558.7 亿且非搜索驱动。
+   - 一手角度：用站点「找货源 + 定制包装 + 寄样实拍 + 低 MOQ」能力，给网红/小卖家一条 Snapchat 闭环：选可演示/可试穿品（美妆/abaya/香氛）→ 寄样拍 AR 可用素材（自有版权，避 TikTok 10/16 图片 IP 新政）→ 达人 Story + Snap-to-Store → WhatsApp 报价成交；点明 Mawthooq/广告主许可。
+   - 内链：`/for-influencers.html` · `/services/product-sourcing-china.html` · `/category-fashion.html` · `/category-beauty-toys.html` · `/blog/source-products-tiktok-shop-saudi-no-container.html`
+
+4. **How to Read a China→Gulf Freight Quote in December 2026: PSS, Hormuz Surcharge, SCoC Timing and the Ramadan Cut-Off**
+   - 为什么现在热：马士基 11/16 起对远东→中东征 PSS（达曼 40HQ $2,000）+ 过霍尔木兹 $1,000/箱；11–12 月进口高峰叠加斋月前置订单，运价高位持稳。
+   - 一手角度：用站点「落地价测算 + 拼箱集运 + 先寄样后大货」能力，教小卖家拆报价单四层（基本海运费/PSS+过峡附加费/两端清关派送/认证费），对比达曼 vs 吉达路径，倒排斋月上架的 SCoC 落地前出证时点，避免用「全包价」比价踩坑。
+   - 内链：`/shipping/china-to-saudi-arabia.html` · `/shipping/china-to-uae.html` · `/gulf-landed-cost-calculator.html` · `/blog/landed-cost-china-to-gulf-explained.html` · `/services/consolidation-shipping-china-gulf.html`
+
+5. **How to Source Workwear, Tote Bags & Activewear for Saudi Women's "Her Economy" in Low MOQs**
+   - 为什么现在热：沙特女性劳动参与率十年从 17% 升至 35%，职业装/通勤包/运动装「她需求」爆发；阿联酋女性影响 80% 购买决策——一个尚未被 How-to 覆盖的人群角度。
+   - 一手角度：用站点「找源头厂 + 定制包装 + 寄样 + 低 MOQ (~48)」能力，给宝妈/女性创业者一条选品→阿英 RTL 标签→小批量测款→WhatsApp 社群复购的清单，兼顾 modest 剪裁与职场/运动场景，避开服装低价红海。
+   - 内链：`/for-moms.html` · `/category-fashion.html` · `/services/custom-branding-packaging.html` · `/services/product-sourcing-china.html` · `/blog/small-batch-clothing-custom-china-gulf-2026.html`
+
+### 三、本周踩词建议（挑 1–2 写）
+
+1. **SASO 2663/2874 空调 12/1 强制 + Q4 批次核验**（12/1 最紧、多源、竞品几乎无中文 How-to、完美契合验厂/寄样/阿语标识）→ **优先级最高**。
+2. **noon 国际卖家 11/19 新规 → 深圳仓测款到 FBN**（全新平台角度、前期空白、契合低 MOQ/定制包装）→ **次优先**。
+3. **Snapchat 26M 用户 + AR 试穿 + WhatsApp 成交**（最新鲜社媒角度、契合网红人设与自有素材版权）→ 高优先 backup，可与 TikTok 无店卖流量旧文做内链互导。
+4. 海运报价拆解与沙特女性「她经济」作长尾差异化 backup（前者契合落地价测算、后者人群角度全新，热度体量待多源确认）。

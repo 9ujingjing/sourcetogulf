@@ -29,6 +29,48 @@ AR_DIR = os.path.join(APP, 'ar')
 TODAY = '2026-11-06'
 AR_HUB_URL = BASE + '/ar/sourcing-belts.html'
 
+# ---------------------------------------------------------------------------
+# 2026-12-02 借鉴 Geekbuying 的转化组件（数据全部真实、不含客户信息）
+# ---------------------------------------------------------------------------
+SPOTLIGHT_LABEL = 'This month\u2019s spotlight \u00b7 December 2026'
+
+# 询价热度榜：依据 quote/ 目录 2026-09 ~ 2026-11 真实书面报价单归并（不写客户名/不写具体数字）
+DEMAND_RANK = [
+    (1, 'Gaming accessories and hobby merchandise',
+     'Several independent buyers requested gamepads, steering-wheel sets and anime-adjacent goods '
+     'within the same quarter.', 'shenzhen-electronics'),
+    (2, 'Sleepwear and home wear',
+     'Repeat demand from social sellers, including a catalogue quotation covering several thousand '
+     'styles in a single request.', 'shantou-chaoyang-sleepwear'),
+    (3, 'Womenswear and matching sets',
+     'Two-piece set enquiries recur from social sellers preparing seasonal drops.',
+     'guangzhou-womenswear'),
+    (4, 'Stationery and school supplies',
+     'A consolidated air shipment quoted for a Dubai stationery buyer; school-season timing drives '
+     'repeat orders.', None),
+    (5, 'Activewear and sportswear',
+     'Pallet-volume quotations for winter restocking from Gulf resellers.', 'fujian-sportswear'),
+]
+
+# 价格拆解：全部为站点既有真实硬数据（GCC 关税 / VAT / 体积重）
+PRICE_STEPS = [
+    ('Ex-factory China', 'Where every quotation should start: goods packed and ready at the works.'),
+    ('Freight', 'Air chargeable weight = CBM \u00d7 167 kg; express = CBM \u00d7 200 kg; '
+                'LCL sea = 1,000 kg per CBM.'),
+    ('Duty', '5% of CIF value under the GCC common tariff, applied at the border.'),
+    ('VAT', 'UAE and Oman 5% \u00b7 Saudi Arabia 15% \u00b7 Bahrain 10%.'),
+    ('Landed price', 'The only number worth comparing across suppliers.'),
+]
+
+# 最近新增：git 历史里 2026-11 真实上线内容
+NEW_ITEMS = [
+    ('Nov 2026', 'Custom mahjong guides \u2014 a hub plus five sub-pages in English and Arabic, '
+                 'with photographed custom samples.', '/mahjong.html'),
+    ('Nov 2026', 'Arabic editions of all eight cluster guides and five service pages, '
+                 'server-rendered.', '/ar/sourcing-belts.html'),
+    ('Nov 2026', 'White Friday air-freight window update for Gulf restocking timelines.', None),
+]
+
 
 def e(s):
     """统一 HTML 转义。可见文本与 schema 同源使用。"""
@@ -198,6 +240,23 @@ PAGE_CSS = """<style>
 .bridge p{font-size:13.2px;line-height:1.65;color:#5F6661;margin:0}
 .bridge a.btn{flex:0 0 auto;background:#0B2B4D;color:#fff;border-radius:99px;padding:11px 22px;text-decoration:none;font-size:13px;font-weight:700}
 .strip-note{font-size:12.5px;color:#5F6661;line-height:1.6;margin-top:14px}
+.rank-list{display:grid;gap:10px}
+.rank-item{display:flex;gap:14px;background:#fff;border:1px solid #E7E1D4;border-radius:12px;padding:14px 16px;align-items:flex-start}
+.rank-item .rk{flex:0 0 30px;height:30px;border-radius:8px;background:#0B2B4D;color:#C9A24B;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+.rank-item b{display:block;font-size:14.5px;color:#0B2B4D;margin-bottom:3px}
+.rank-item p{font-size:12.8px;color:#5F6661;line-height:1.6;margin:0 0 6px}
+.rank-item .more{font-size:12.5px;color:#0B2B4D;font-weight:700;text-decoration:none}
+.rank-item .more:hover{text-decoration:underline}
+.price-flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.price-flow > div{background:#fff;border:1px solid #E7E1D4;border-radius:12px;padding:13px 14px;text-align:center}
+.price-flow b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8A6D2A;margin-bottom:5px}
+.price-flow span{font-size:12.8px;color:#17201D;line-height:1.55}
+.new-list{display:grid;gap:10px}
+.new-item{background:#fff;border:1px solid #E7E1D4;border-radius:12px;padding:13px 16px;display:flex;gap:12px;align-items:baseline}
+.new-item time{font-size:11px;font-weight:700;color:#8A6D2A;flex:0 0 auto;letter-spacing:.05em;text-transform:uppercase}
+.new-item span{font-size:13.8px;line-height:1.6;color:#17201D}
+.new-item span a{color:#0B2B4D;font-weight:600;text-decoration:none}
+.new-item span a:hover{text-decoration:underline}
 @media(max-width:720px){.fact-grid{grid-template-columns:repeat(2,1fr)}.belt-hero{padding:38px 0 34px}.belt-sec{padding:32px 0}}
 @media(max-width:420px){.fact-grid{grid-template-columns:1fr}}
 </style>"""
@@ -287,7 +346,8 @@ def hub_body():
              % hub_overview_svg())
 
     # 趋势品类入口：麻将定制（同一套 sourcing 语义，不列价格、不做零售）
-    p.append('<section class="belt-sec" id="trending"><span class="belt-kicker">Trending category</span>'
+    p.append('<section class="belt-sec" id="trending"><span class="belt-kicker">'
+             + e(SPOTLIGHT_LABEL) + '</span>'
              '<h2>Custom mahjong sets for the Gulf</h2>'
              '<p class="sec-sub">Regional media report mahjong moving into Gulf cafés, clubs and gifting '
              'programmes. Most custom sets online are built for American Mah Jongg; Gulf tables usually '
@@ -320,6 +380,19 @@ def hub_body():
         p.append('</div>')
     p.append('</div></section>')
 
+    # 询价热度榜（真实报价单归并，无客户信息、无具体数字）
+    p.append('<section class="belt-sec" id="demand"><span class="belt-kicker">Demand signal</span>'
+             '<h2>What Gulf buyers asked for, September&ndash;November 2026</h2>'
+             '<p class="sec-sub">Ranked by the written quotations we issued to Gulf buyers over the '
+             'past ninety days. The ranking reflects enquiry demand, not sales, and carries no '
+             'customer details.</p><div class="rank-list">')
+    for rank, cat, desc, slug in DEMAND_RANK:
+        more = ('<a class="more" href="/belts/%s.html">Open the cluster guide &rarr;</a>' % slug
+                if slug else '')
+        p.append('<div class="rank-item"><span class="rk">%d</span><div><b>%s</b>'
+                 '<p>%s</p>%s</div></div>' % (rank, e(cat), e(desc), more))
+    p.append('</div></section>')
+
     # 8 张产业带卡片（带实拍缩略图）
     p.append('<section class="belt-sec" id="clusters"><span class="belt-kicker">The eight clusters</span>'
              '<h2>Eight Chinese clusters that recur in Gulf sourcing</h2>'
@@ -340,6 +413,17 @@ def hub_body():
                  % ''.join('<span>%s</span>' % e(t) for t in fits[:2]))
         p.append('</div></div>')
     p.append('</div></section>')
+
+    # 价格拆解（真实费率，指向 cost index 页）
+    p.append('<section class="belt-sec" id="price-anatomy"><span class="belt-kicker">Cost transparency</span>'
+             '<h2>What a landed Gulf price is actually made of</h2>'
+             '<p class="sec-sub">Before comparing quotations, a buyer should be able to rebuild the '
+             'landed price. These are the rules that surprise first-time importers most.</p>'
+             '<div class="price-flow">')
+    for k, v in PRICE_STEPS:
+        p.append('<div><b>%s</b><span>%s</span></div>' % (e(k), e(v)))
+    p.append('</div><p class="strip-note">A worked retail-to-landed example is maintained on the '
+             '<a href="/gulf-import-cost-index.html">Gulf import cost index page</a>.</p></section>')
 
     # 排除项
     p.append('<section class="belt-sec excl" id="exclusions"><span class="belt-kicker">Read this before you enquire</span>'
@@ -388,6 +472,14 @@ def hub_body():
     # FAQ
     p.append('<section class="belt-sec"><span class="belt-kicker">FAQ</span>'
              '<h2>Common questions</h2><div>%s</div></section>' % faq_html(HUB_FAQ))
+
+    # 最近新增（真实上线记录，freshness 信号）
+    p.append('<section class="belt-sec" id="whats-new"><span class="belt-kicker">Recently added</span>'
+             '<h2>New on this site</h2><div class="new-list">')
+    for when, text, href in NEW_ITEMS:
+        item = ('<a href="%s">%s</a>' % (href, e(text))) if href else e(text)
+        p.append('<div class="new-item"><time>%s</time><span>%s</span></div>' % (e(when), item))
+    p.append('</div></section>')
 
     p.append('<section class="belt-sec">%s</section>' % cta_band(
         'Start from a specification, not a price list',
@@ -695,6 +787,34 @@ def ar_hub_html():
                  '<div class="local">%s</div></div>' % (icon_svg('boxes'), e(name), e(local)))
     p.append('</div></section>')
 
+    # 询价热度榜（阿语 SSR）
+    p.append('<section class="belt-sec" id="demand"><span class="belt-kicker">مؤشّر الطلب</span>'
+             '<h2>ما طلبه المشترون في الخليج، سبتمبر&ndash;نوفمبر 2026</h2>'
+             '<p class="sec-sub">الترتيب بحسب عروض الأسعار المكتوبة التي أصدرناها لمشترين خليجيين '
+             'خلال التسعين يوماً الماضية. يعكس الترتيب الطلب الاستفساري لا المبيعات، ولا يتضمّن أي '
+             'بيانات للعملاء.</p><div class="rank-list">')
+    AR_RANK = [
+        ('ملحقات الألعاب ومنتجات الهوايات',
+         'طلبات متعدّدة من مشترين مستقلين لأذرع التحكم ومجموعات عجلة القيادة ومنتجات الأنمي.',
+         'shenzhen-electronics'),
+        ('ملابس النوم والمنزل',
+         'طلب متكرّر من البائعين الاجتماعيين، بينها عرض فهرس يغطي آلاف الطرز في طلب واحد.',
+         'shantou-chaoyang-sleepwear'),
+        ('الأزياء النسائية والأطقم المتناسقة',
+         'استفسارات متكرّرة عن أطقم القطعتين من البائعين الاجتماعيين.',
+         'guangzhou-womenswear'),
+        ('قرطاسية ومستلزمات مدارس',
+         'شحنة جوية مجمّعة مُسعّرة لمشتري قرطاسية في دبي.', None),
+        ('ملابس رياضية',
+         'عروض بكميات بالات لإعادة التزويد الشتوية.', 'fujian-sportswear'),
+    ]
+    for i, (cat, desc, slug) in enumerate(AR_RANK, 1):
+        more = ('<a class="more" href="/ar/belts/%s.html">افتح دليل التجمّع &rarr;</a>' % slug
+                if slug else '')
+        p.append('<div class="rank-item"><span class="rk">%d</span><div><b>%s</b>'
+                 '<p>%s</p>%s</div></div>' % (i, e(cat), e(desc), more))
+    p.append('</div></section>')
+
     p.append('<section class="belt-sec"><span class="belt-kicker">التجمّعات الثمانية</span>'
              '<h2>ثمانية تجمّعات صينية تتكرّر في التوريد إلى الخليج</h2>'
              '<p class="sec-sub">كل بطاقة تفتح دليلاً كاملاً بالإنجليزية: ما يصنعه التجمّع، '
@@ -710,6 +830,24 @@ def ar_hub_html():
                     e(b['facts'][0][1])))
     p.append('</div></section>')
 
+    # 价格拆解（阿语 SSR，真实费率）
+    p.append('<section class="belt-sec" id="price-anatomy"><span class="belt-kicker">شفافية التكلفة</span>'
+             '<h2>مم يتكوّن السعر النهائي عند الوصول إلى الخليج فعلياً</h2>'
+             '<p class="sec-sub">قبل مقارنة أي عرض سعر، يجب أن يكون المشتري قادراً على إعادة بناء '
+             'السعر النهائي. هذه القواعد أكثر ما يُفاجئ المستوردين لأول مرة.</p>'
+             '<div class="price-flow">')
+    AR_PRICE = [
+        ('سعر المصنع في الصين', 'نقطة البداية الصحيحة لكل عرض سعر: البضاعة معبّأة وجاهزة في المصنع.'),
+        ('الشحن', 'الوزن الحجمي جواً = CBM × 167 كغ؛ شركاء الشحن السريع = CBM × 200 كغ؛ '
+                  'البحري LCL = 1,000 كغ لكل CBM.'),
+        ('الجمارك', '5% من قيمة CIF بموجب التعريفة الجمركية الموحّدة لدول مجلس التعاون.'),
+        ('ضريبة القيمة المضافة', 'الإمارات وعُمان 5% · السعودية 15% · البحرين 10%.'),
+        ('السعر النهائي', 'الرقم الوحيد الذي يستحق المقارنة بين الموردين.'),
+    ]
+    for k, v in AR_PRICE:
+        p.append('<div><b>%s</b><span>%s</span></div>' % (e(k), e(v)))
+    p.append('</div></section>')
+
     p.append('<section class="belt-sec excl"><span class="belt-kicker">اقرأ هذا قبل الاستفسار</span>'
              '<h2>ما لا نتولّاه</h2><p class="sec-sub">نوضّح هذا مقدّماً توفيراً لوقت الطرفين. '
              'هذه حدود نطاق العمل، لا أحكام على المشتري.</p><div class="excl-grid">')
@@ -721,6 +859,21 @@ def ar_hub_html():
              '<h2>أسئلة متكرّرة</h2><div>')
     for q, a in AR_FAQ:
         p.append('<div class="faq-item"><h3>%s</h3><p>%s</p></div>' % (e(q), e(a)))
+    p.append('</div></section>')
+
+    # 最近新增（阿语 SSR）
+    p.append('<section class="belt-sec" id="whats-new"><span class="belt-kicker">أُضيف حديثاً</span>'
+             '<h2>جديد على الموقع</h2><div class="new-list">')
+    AR_NEW = [
+        ('نوفمبر 2026', 'أدلة الماه جونغ المخصّصة — صفحة رئيسية وخمس صفحات فرعية بالإنجليزية '
+                        'والعربية، مع صور عيّنات مخصّصة.', '/mahjong.html'),
+        ('نوفمبر 2026', 'نسخ عربية لجميع أدلة التجمّعات الثمانية وخمس صفحات خدمات، '
+                        'معالجة من الخادم.', '/ar/sourcing-belts.html'),
+        ('نوفمبر 2026', 'تحديث نافذة الشحن الجوي للجمعة البيضاء لجداول إعادة التزويد الخليجية.', None),
+    ]
+    for when, text, href in AR_NEW:
+        item = ('<a href="%s">%s</a>' % (href, e(text))) if href else e(text)
+        p.append('<div class="new-item"><time>%s</time><span>%s</span></div>' % (e(when), item))
     p.append('</div></section>')
 
     p.append('<section class="belt-sec"><div class="cta-band"><h2>ابدأ من مواصفة، لا من قائمة أسعار</h2>'

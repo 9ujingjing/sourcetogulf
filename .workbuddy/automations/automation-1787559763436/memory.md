@@ -41,3 +41,11 @@
 - 最热 fresh 信号：① SASO 11/8 通知——低压电器纳入 GCC 低压电器法规、门窗配件新纳入，12 月上旬生效（多源中单源但官方可查，本轮差异化最强）；② 迪拜 Notice 16/2026 CIF≤AED1000 免关税+60天退货（VAT5%/12位HS不变，仅迪拜）；③ 白五 11/27、Amazon.sa 提报 11/19 截止、紧接 12/2 国庆；④ 宠物降温毛利70%+复购40%被低估；⑤ 斋月海运死线 12/6–12/11。
 - 踩词建议：优先写「SASO 低压电器+门窗 12月扩容发货前自查清单」（最新鲜+竞品空白）；次优先「UAE AED1000 免税重构落地价模型」；白五→国庆背靠背备货为时间最紧 backup。
 - 已校验内链真实存在（Glob 复核）：/category-home.html、/category-tech.html、/category-beauty-toys.html、/shipping/china-to-saudi-arabia.html、/shipping/china-to-uae.html、/gulf-landed-cost-calculator.html、/gcc-tariff-vat-reference.html、/blog/saber-2026-saudi-buyers-playbook.html、/blog/landed-cost-china-to-gulf-explained.html、/blog/white-friday-2026-china-gulf-small-business.html、/blog/ramadan-2027-china-sourcing-calendar.html、/blog/gulf-trends-2026-china-sourcing.html、/blog/sourcing-for-livestream-sellers-gulf.html、/services/quality-inspection-china.html、/services/product-sourcing-china.html、/services/custom-branding-packaging.html、/services/consolidation-shipping-china-gulf.html、/for-small-businesses.html、/for-moms.html、/for-resellers.html、/for-influencers.html、/solutions.html 均存在。
+
+## 2026-11-23（周一，自动化 WebSearch 生成 §11）
+- 方法：WebSearch 实抓 6 组（SASO 12/1 空调 2663/2874 新标+Q4 批次核验 / noon 11/19 国际卖家新规 / TikTok Shop 海湾未上线+独立App谣言 / Snapchat 沙特社交电商体量 / noon+GCC 热卖品类 / 中东海运 PSS+FTA）。
+- 产出：7 条信号 + 5 个候选 How-to 选题，已追加到 `growth/trend-radar.md` §11（带日期分隔线）。
+- 最热 fresh 信号：① **SASO 2663:2025/2874:2025 空调 12/1 强制**（EER→SEER、T1/T3 高温测试、旧机可能被拒；叠加 Q4 SCoC 提单+批号绑定、抽检 8%→15%、旧报告 12/31 换版，多源、竞品无中文 How-to）；② **noon 11/19 国际卖家新规**（执照≥15天、每SKU 12位HS+原产国、独立条码、UAE店免沙特执照/VAT开KSA，前期从未写 noon 入驻）；③ 马士基 11/16 起远东→中东 PSS（达曼40HQ $2,000）+霍尔木兹$1,000/箱、SCoC落地前出证；④ Snapchat 沙特 2600万MAU、87% AR试穿、社交电商$558.7亿；⑤ noon四大赢家品类（保温饮具/感应夜灯月7万单/收纳/阿语美妆）、GCC香氛$42.2亿+UAE香水+23%。
+- 踩词建议：优先写「SASO 2663/2874 空调 12/1 强制+Q4 批次核验」（最紧+竞品空白）；次优先「noon 国际卖家 11/19 新规→深圳仓测款到FBN」（全新平台角度）；Snapchat 26M+AR试穿为高优先 backup。
+- 已校验内链真实存在（Bash 逐文件复核，29/29 通过）：本期所有引用页面均存在。
+- 注意：FTA 仍停留 10/25 多哈会谈「准备签署」，与 §9/§10 同源、无新进展，本期未单独立题；TikTok Shop 未上线为持续纠偏背景，未重复立题。

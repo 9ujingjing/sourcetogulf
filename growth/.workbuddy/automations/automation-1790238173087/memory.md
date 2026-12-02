@@ -61,6 +61,23 @@
 - **自检**：LinkedIn 176 词（120–180 内）；品牌词/superlative 仅出现在红线提示行，正文无；WA 号出现 5 处一致
 - **回传缺口**：自 09-28 起无新回传，基线仍 FB440/IG344/LinkedIn15
 
+## 2026-11-19 (Thu, Gulf working day)
+- **产出**：social-calendar/2026-11-19.md（FB/IG 全发；LinkedIn 昨天 11-18 刚发，今天以加人+评论为核心、帖文可选备用）
+- **垂直轮换**：宠物用品 / pet supplies（全库日历首用）—— 避开最近 3 个的 美妆/modestwear/多品类小件打样
+- **钩子**：FB/IG 产业带地图（"pet supplies 不是一个市场而是分散产业带"，上次 11-11 非最近 3 个）+ LinkedIn 信息差（上游排雷：合规进关+旺季交期，区别于 11-18 起订量信息差）
+- **素材**：内容库无宠物真实案例 → 按规则全标 [示例]，基于公司事实创作，客户用 "a Dubai pet brand" 匿名
+- **合规自检**：WA 号 5 处一致、正文无品牌词/superlative、工厂匿名、报价仅区间、无厂名/链接；LinkedIn 177 词（120–180 内）
+- **回传缺口**：自 09-28 起无新回传，基线仍 FB440/IG344/LinkedIn15
+
+## 2026-11-20 (Fri, Gulf weekend = light day)
+- **产出**：social-calendar/2026-11-20.md（轻量日：FB 群组互动为唯一必做，LinkedIn 加人+评论照常，IG Reels/FB 主页帖可选）
+- **判断**：周五=海湾周末，按规则「不推重发布」
+- **垂直轮换**：自有品牌女包 / private-label handbags（全库日历首用）—— 避开最近 3 个的 宠物/多SKU打样/modestwear；区别于 10-10 快时尚女装、11-06 珠宝
+- **钩子**：反问挑战（"Name one accessory a Gulf boutique CAN'T source from China."，上次 11-16 非最近 3 个）+ LinkedIn 信息差（贴牌真相：五金/内衬/车线在下单前决定）—— 避开 11-17/18/19 的 MOQ破除/价格反差/产业带地图
+- **素材**：content-library/assets/sourcetogulf-content-assets-10.md 素材06/07 匿名画像（海湾女性小创业者、1件起订轻创业、引向自有品牌），仿牌情节全部剔除、只做合规转写；女包品类情节标 [示例]，客户 "a small Gulf boutique"
+- **合规自检**：WA 号 5 处一致、正文无品牌词/superlative（仅红线提示行出现）、工厂匿名、报价仅区间、无厂名/链接；仿牌主动转「自有品牌」；LinkedIn 163 词（120–180 内）
+- **回传缺口**：自 09-28 起无新回传，基线仍 FB440/IG344/LinkedIn15
+
 ## 2026-10-27 (Tue, Gulf working day)
 - **产出**：social-calendar/2026-10-27.md（三平台全发 + 拍摄清单 + 达标线）
 - **判断**：周二=海湾工作日，按规则 FB/IG 必发、LinkedIn 隔天照发；非轻量日
