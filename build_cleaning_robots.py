@@ -23,6 +23,48 @@ def bi(en, ar):
 
 WA_MSG = 'Hi%20SourceToGulf!%20We%20run%20facility%20management%2Fcleaning%20in%20the%20Gulf%20and%20want%20a%20quote%20for%20cleaning%20robots%20or%20drone%20cleaning.'
 
+# ---- 实拍图库 ---------------------------------------------------------------
+# 源图由 prepare_robot_images.py 脱敏后输出到 images/robots/。
+# 只上「地面清扫设备」——与页面主推的清洁服务直接对应；展厅无人机阵列、
+# 消防车、装配线、带车牌的车队、机场配送机器人一律不用（机型不符或含
+# 第三方品牌 / 人脸 / 车牌 / 产线信息）。
+GALLERY = [
+    ('/images/robots/autonomous-ride-on-sweeper.jpg',
+     'Autonomous ride-on floor sweeper with four orange side brushes in a showroom',
+     'Ride-on sweeper — large indoor floors',
+     'A cabbed unit with four side brushes for malls, airport terminals, exhibition halls and other large hard-floor areas. Night-shift cleaning with an operator on board.',
+     'مكنسة بقيادة — الأرضيات الداخلية الواسعة',
+     'وحدة بمقصورة وأربع فرش جانبية للمولات وصالات المطارات وقاعات المعارض وسائر الأرضيات الصلبة الواسعة، مع تنظيف في الوردية الليلية بمشغّل على متنها.'),
+    ('/images/robots/autonomous-outdoor-sweeper.jpg',
+     'Driverless outdoor sweeping robot with blue wave livery and an open service bay',
+     'Driverless sweeper — outdoor routes',
+     'An autonomous sweeper for compound roads, industrial parks and car parks. The open service bay shows the accessible drive and electronics layout that our pre-shipment inspection checks.',
+     'مكنسة بدون سائق — المسارات الخارجية',
+     'مكنسة ذاتية لطرق المركّبات والملاعب الصناعية ومواقف السيارات. تُظهر فتحة الصيانة المفتوحة سهولة الوصول إلى مجموعة القيادة والإلكترونيات، وهو ما يتحقق منه فحصنا قبل الشحن.'),
+]
+
+GALLERY_NOTE_EN = ('These are real photographs of the equipment class, not renders or stock images. '
+                   'Brand marks, factory signage and any identifying text are removed under our '
+                   'supplier-confidentiality policy. The exact model, configuration and rated operating '
+                   'envelope are confirmed in your written quotation — never from a photograph.')
+GALLERY_NOTE_AR = ('هذه صور حقيقية لفئة المعدات، لا رسوم توضيحية أو صور مخزنة. تُزال العلامات التجارية '
+                   'ولافتات المصنع وأي نصوص تعرّفية بموجب سياسة السرية مع موردينا. ويُحدَّد الطراز '
+                   'والتكوين ونطاق التشغيل المقدَّر بدقة في عرض السعر المكتوب — وليس من صورة.')
+
+# ⚠️ 必须作为第二个 <style> 块：sync_header_footer.py 只替换每页第一个 <style>，
+#    合并进主样式会在下次全站 sync 时被覆盖。
+GALLERY_CSS = """<style>
+.rg-wrap{margin:34px 0 38px}
+.rg-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.rg-item{margin:0;background:#fff;border:1px solid #E7E1D4;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(23,32,29,.05)}
+.rg-item img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.rg-item figcaption{padding:14px 16px 16px;border-top:1px solid #E7E1D4;font-size:13.5px;line-height:1.6;color:#3d4a45}
+.rg-item figcaption b{display:block;font-size:14.5px;color:#17201d;margin-bottom:5px}
+.rg-item figcaption span{display:block}
+.rg-note{font-size:12.5px;line-height:1.65;color:#6b7570;margin:12px 0 0}
+@media(max-width:700px){.rg-grid{grid-template-columns:1fr}}
+</style>"""
+
 FAQ = [
     ('What cleaning and patrol equipment can I source for the Gulf through SourceToGulf?',
      'Four proven lines from a Shanghai-based unmanned-equipment manufacturer group with twelve years in the field: walk-behind floor scrubbers (90 L tanks, 550 mm brush, about 1,980 sqm per hour); outdoor sweeper-security vehicles (up to 12,000 sqm per charge, 180 L waste and 80 L water tanks, AI camera for fire, smoke and plate detection); indoor and outdoor patrol robots on a shared cloud platform (one operator can manage up to 50 units); and facade and solar-panel cleaning drones (30 kg payload, 8 MPa high-pressure wash, 30 L tank). The group reports overseas sales and service centers including Dubai.'),
@@ -48,6 +90,40 @@ FAQ_AR = [
     ('هل يمكن أن نبدأ بمشروع تجريبي بدلاً من شراء أسطول كامل؟',
      'نعم، وهذا هو المسار الموصى به. أرسل صور الموقع ومخططاً بسيطاً: نعيد لك مقترح تشكيلة أسطول بسعر شامل واحد، ونرتّب تجربة بالإيجار أو شراء صغير مع تدريب المشغلين، ثم نخطط لقطع الغيار والمستهلكات قبل أي توسّع.'),
 ]
+
+
+def gallery():
+    """英阿双语实拍图库（alt 保持英文，caption 随语言切换）。"""
+    out = ['<div class="rg-wrap">']
+    H = 'Real units, not renders'
+    out.append('<h2%s>%s</h2>' % (bi(H, 'وحدات حقيقية، لا رسوم توضيحية'), H))
+    out.append('<div class="rg-grid">')
+    for src, alt, t_en, d_en, t_ar, d_ar in GALLERY:
+        out.append('<figure class="rg-item">'
+                   '<img src="%s" alt="%s" width="900" height="900" loading="lazy" decoding="async">'
+                   '<figcaption><b%s>%s</b><span%s>%s</span></figcaption>'
+                   '</figure>' % (src, alt, bi(t_en, t_ar), t_en, bi(d_en, d_ar), d_en))
+    out.append('</div>')
+    out.append('<p class="rg-note"%s>%s</p>' % (
+        bi(GALLERY_NOTE_EN, GALLERY_NOTE_AR), GALLERY_NOTE_EN))
+    out.append('</div>')
+    return '\n'.join(out)
+
+
+def image_jsonld():
+    """WebPage + ImageObject：让图片被搜索与 AI 引擎当成页面事实收录。"""
+    import json
+    return json.dumps({
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "url": BASE + '/' + FILE,
+        "name": "Autonomous Cleaning & Patrol Equipment for Gulf Facility Teams",
+        "image": [
+            {"@type": "ImageObject", "url": BASE + g[0], "width": 900, "height": 900,
+             "caption": g[2], "contentUrl": BASE + g[0]}
+            for g in GALLERY
+        ],
+    }, ensure_ascii=False)
 
 
 def equipment_table():
@@ -147,6 +223,9 @@ def body():
         bi(INTRO_EN,
            'أعمالنا الأساسية هي التوريد بالدفعات الصغيرة لبائعي الخليج — الأزياء والمجوهرات والتغليف. هذه الصفحة هي الاستثناء ذو النطاق الكبير: معدات تنظيف ودوريات ذاتية لفرق المرافق، تُعرض بنفس الانضباط. مجموعة المصنّعين خلفها تجمع اثني عشر عاماً في المعدات المأهولة، ومنصة قيادة ذاتية L4 استُخدمت في مشاريع أمنية وشرطية، ومنصة سحابية خاصة لإدارة الأساطيل، ونقاط خدمة خارجية بينها دبي. نُبقي اسمهم خارج هذه الصفحة كسياسة — بدلاً منه تحصل على تدقيق مصنع وفيديوهات عرض وعرض سعر شامل مكتوب قبل أي التزام.'),
         INTRO_EN))
+
+    # ---- real equipment photos ----
+    p.append(gallery())
 
     # ---- equipment table ----
     H2_EN = 'Equipment you can source — 2026 specifications'
@@ -321,6 +400,8 @@ def main():
         canonical=BASE + '/' + FILE,
         body_inner=body(),
         json_ld=faq_jsonld(),
+        extra_head=(GALLERY_CSS + '\n<script type="application/ld+json">\n'
+                    + image_jsonld() + '\n</script>\n'),
     )
     out = os.path.join(APP, FILE)
     with open(out, 'w', encoding='utf-8') as f:
