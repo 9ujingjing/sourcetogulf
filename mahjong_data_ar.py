@@ -82,9 +82,74 @@ AR_SAMPLE_PHOTOS = {
         'أحجار ماجونج وردية بظهور لؤلؤية وأوجه مخصّصة برسوم زهرية',
         'عيّنة مخصّصة وردية بظهور لؤلؤية ورسوم متناسقة للأوجه. يُعتمد اللون '
         'والتشطيب على عيّنة فعلية لا على صورة الشاشة.'),
+
+    # 2026-12-02：与英文真相源一一对应的 12 张真实实拍（prepare_mahjong_images.py 脱敏导入）。
+    'material_swatches': (
+        'images/mahjong/sample-material-swatches.jpg',
+        'لوحة عيّنات ألوان للمواد بألوان صلبة وتشطيبات لؤلؤية ومحبّبة',
+        'لوحة مرجعية للمواد تُستخدم في مرحلة أخذ العيّنات. يُناقش اللون والتشطيب '
+        'وبنية الطبقات على عيّنات فعلية؛ وليست هذه قائمة ألوان منشورة أو قائمة توافر.'),
+    'pearl_swatches': (
+        'images/mahjong/sample-pearl-swatches.jpg',
+        'عيّنات مواد مروحية بتشطيبات لؤلؤية ولامعة ومطبوعة',
+        'عيّنات مواد مفتوحة على شكل مروحة تُظهر تشطيبات لؤلؤية ولامعة ومطبوعة. '
+        'بطاقات العيّنات مراجع لعمل المواصفة، لا دليلاً على خيارات متوفرة في المخزون.'),
+    'edge_green': (
+        'images/mahjong/sample-layered-edge-green.jpg',
+        'فراغات أحجار مكدّسة تُظهر حافة طبقية بالأخضر والأبيض',
+        'تظهر الحواف الطبقية على فراغات أحجار مكدّسة، حيث تُقرأ الطبقات اللونية '
+        'من الجانب. تُعتمد بنية الحافة على عيّنة فعلية قبل اعتماد الرسم النهائي.'),
+    'edge_stripe': (
+        'images/mahjong/sample-layered-edge-stripe.jpg',
+        'فراغات أحجار مكدّسة بحواف طبقية مقلّمة بالأصفر والأسود',
+        'حافة طبقية مقلّمة على فراغات مكدّسة. تسلسل الطبقات خيار ضمن المواصفة، '
+        'مستقل عن رسوم أوجه الأحجار وعددها.'),
+    'backs_emerald': (
+        'images/mahjong/sample-backs-emerald.jpg',
+        'ظهور أحجار ماجونج خضراء داكنة في كتلة عيّنة مغلّفة',
+        'كتلة عيّنة مغلّفة لظهور أحجار خضراء داكنة. يوضّح الغلاف الواقي حالة '
+        'العيّنة، ولا يُظهر مجموعة نهائية منزوعة الغلاف.'),
+    'backs_violet': (
+        'images/mahjong/sample-backs-violet.jpg',
+        'ظهور أحجار ماجونج بنفسجية في كتلة عيّنة مغلّفة',
+        'ظهور أحجار بنفسجية ضمن كتلة عيّنة مغلّفة. يُقيَّم اللون على العيّنة '
+        'الفعلية لا على صورة الشاشة.'),
+    'backs_blush': (
+        'images/mahjong/sample-backs-blush-wrapped.jpg',
+        'كتلة أحجار ماجونج وردية باهتة محمولة باليد داخل غلاف واقٍ',
+        'كتلة أحجار وردية محمولة باليد وما زالت مغلّفة. تُستخدم العيّنات المغلّفة '
+        'لتحقّق من اللون والتشطيب؛ وتُحدَّد العلبة والحشوة وبطاقة القواعد كل على حدة.'),
+    'backs_emerald_wrapped': (
+        'images/mahjong/sample-backs-emerald-wrapped.jpg',
+        'كتلة أحجار خضراء شفافة محمولة باليد داخل غلاف واقٍ',
+        'كتلة أحجار خضراء شفافة محمولة للفحص وما زالت مغلّفة. تُراجَع '
+        'الشفافية وتشطيب الحافة على العيّنة قبل اعتماد الرسم النهائي.'),
+    'faces_winter': (
+        'images/mahjong/sample-faces-winter.jpg',
+        'أوجه أحجار ماجونج مخصّصة برسوم موسمية ورموز CRAK وBAM وDOT',
+        'أوجه مخصّصة بالنمط الأمريكي برسوم موسمية. الرموز وأحجار الجوكر تخصّ '
+        'هذه النسخة، ولا تُستبدل بمواصفة المجموعة الصينية الكلاسيكية بـ144 حجراً.'),
+    'faces_rabbit': (
+        'images/mahjong/sample-faces-rabbit.jpg',
+        'أوجه أحجار ماجونج مخصّصة بأطقم الدوائر ورسوم خطية بسيطة',
+        'معالجة مخصّصة هادئة لأوجه الأحجار بأطقم الدوائر على خلفية داكنة. '
+        'يُعتمد رسم الوجه على بروفة مطبوعة، ويُؤكَّد عدد الأحجار والنسخة كل على حدة.'),
+    'faces_scattered': (
+        'images/mahjong/sample-faces-scattered.jpg',
+        'أحجار ماجونج مخصّصة مبعثرة تُظهر أطقماً مختلطة وأحجار جوكر',
+        'رسوم أوجه متنوّعة على أحجار مبعثرة. يظهر الترتيب ورموز الأطقم في الصورة، '
+        'لكن الترتيب المبعثر ليس قائمة تحقّق لعدد الأحجار.'),
+    'classic_suits': (
+        'images/mahjong/sample-classic-suits.jpg',
+        'أوجه أحجار ماجونج صينية كلاسيكية بأطقم الحروف والخيزران والدوائر',
+        'أطقم الحروف والخيزران والدوائر مع الأحجار الشرفية في ترتيب صيني كلاسيكي. '
+        'تُظهر الصورة عائلات الأحجار، لا عدداً كاملاً ولا مجموعة نهائية.'),
 }
 
-AR_HUB_SHOTS = [AR_SAMPLE_PHOTOS[k] for k in ('leopard_backs', 'american_layout', 'chinese_suits')]
+# 2026-12-02：hub 从 3 张扩到 6 张，与英文版顺序一致。
+AR_HUB_SHOTS = [AR_SAMPLE_PHOTOS[k] for k in (
+    'leopard_backs', 'material_swatches', 'edge_green',
+    'american_layout', 'chinese_suits', 'backs_blush')]
 
 AR_HUB_FAQ = [
     ('لماذا يتحدّث الجميع في دبي عن الماجونج؟',
@@ -477,17 +542,24 @@ AR_PAGES = [
     },
 ]
 
+# 2026-12-02：与英文版逐页一一对应。
 AR_PAGE_SHOTS = {
     'custom-mahjong-sets': [AR_SAMPLE_PHOTOS[k] for k in
-                            ('leopard_backs', 'leopard_faces', 'green_layers', 'pink_marble')],
-    'en-arabic-rule-cards': [AR_SAMPLE_PHOTOS[k] for k in ('chinese_suits', 'american_layout')],
-    'corporate-gifting': [AR_SAMPLE_PHOTOS[k] for k in ('blush_pearl', 'pink_marble', 'leopard_backs')],
-    'buying-guide': [AR_SAMPLE_PHOTOS[k] for k in ('american_layout', 'chinese_suits', 'green_layers')],
-    'compliance-gcc': [AR_SAMPLE_PHOTOS[k] for k in ('chinese_suits', 'green_layers')],
+                            ('leopard_backs', 'leopard_faces', 'material_swatches',
+                             'pearl_swatches', 'edge_green', 'edge_stripe')],
+    'en-arabic-rule-cards': [AR_SAMPLE_PHOTOS[k] for k in
+                             ('chinese_suits', 'american_layout', 'classic_suits', 'faces_winter')],
+    'corporate-gifting': [AR_SAMPLE_PHOTOS[k] for k in
+                          ('blush_pearl', 'pink_marble', 'backs_blush', 'backs_violet')],
+    'buying-guide': [AR_SAMPLE_PHOTOS[k] for k in
+                     ('american_layout', 'chinese_suits', 'green_layers',
+                      'backs_emerald', 'faces_scattered')],
+    'compliance-gcc': [AR_SAMPLE_PHOTOS[k] for k in
+                       ('chinese_suits', 'green_layers', 'backs_emerald_wrapped', 'faces_rabbit')],
 }
 
 AR_PHOTO_SECTIONS = {
-    'custom-mahjong-sets': ('عيّنات أحجار مخصّصة', 'رسوم الأوجه وطباعة الظهور والطبقات اللونية'),
+    'custom-mahjong-sets': ('عيّنات أحجار مخصّصة', 'رسوم الأوجه وطباعة الظهور وعيّنات المواد والحواف الطبقية'),
     'en-arabic-rule-cards': ('ما يجب أن تشرحه بطاقة التعليم', 'الأطقم والأحجار الشرفية الصينية مقابل الجوكر الأمريكي'),
     'corporate-gifting': ('مراجع لعرض الهدايا', 'رسوم متناسقة وتشطيبات لؤلؤية وظهور مخصّصة'),
     'buying-guide': ('قارن النسخة قبل التشطيب', 'الجوكر الأمريكي والأطقم الصينية والطبقات الزخرفية قرارات مختلفة'),

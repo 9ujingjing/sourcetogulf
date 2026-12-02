@@ -86,9 +86,76 @@ SAMPLE_PHOTOS = {
         'Blush pink mahjong tiles with pearlescent backs and custom floral faces',
         'A blush-coloured custom sample with pearlescent backs and coordinated face artwork. '
         'Colour and finish are approved on a physical sample rather than from a screen image.'),
+
+    # 2026-12-02：从 ~/Desktop/mahjong 用户确认的真实实拍中脱敏导入（prepare_mahjong_images.py）。
+    # 图注只描述画面可见内容：材料样片一律写 reference for sampling，不暗示可选现货色；
+    # 带保护膜的写 wrapped sample condition，不暗示拆封成品；不写品牌/客户/工厂/价格/MOQ。
+    'material_swatches': (
+        'images/mahjong/sample-material-swatches.jpg',
+        'Material colour swatch board with solid, pearl and textured sample chips',
+        'A material reference board used during sampling. Colour, finish and layer structure '
+        'are discussed against physical chips; this is not a published colour range or an availability list.'),
+    'pearl_swatches': (
+        'images/mahjong/sample-pearl-swatches.jpg',
+        'Fanned pearlescent and patterned material sample chips',
+        'Fanned material chips showing pearlescent, glitter and printed finishes. Sample cards '
+        'are references for specification work, not a catalogue of stocked options.'),
+    'edge_green': (
+        'images/mahjong/sample-layered-edge-green.jpg',
+        'Stacked tile blanks showing layered green and white edge construction',
+        'Layered edges are visible on stacked tile blanks, where separate colour layers can be '
+        'read from the side. Edge construction is confirmed on a physical sample before artwork is approved.'),
+    'edge_stripe': (
+        'images/mahjong/sample-layered-edge-stripe.jpg',
+        'Stacked tile blanks with yellow and black striped layered edges',
+        'A striped layered edge on stacked blanks. The layer sequence is a specification choice, '
+        'separate from tile face artwork and tile count.'),
+    'backs_emerald': (
+        'images/mahjong/sample-backs-emerald.jpg',
+        'Deep green mahjong tile backs in a wrapped sample block',
+        'A wrapped sample block of deep green tile backs. The protective wrap shows sample '
+        'condition; it does not depict an unwrapped finished set.'),
+    'backs_violet': (
+        'images/mahjong/sample-backs-violet.jpg',
+        'Violet mahjong tile backs in a wrapped sample block',
+        'Violet tile backs in a wrapped sample block. Colour is assessed on the physical '
+        'sample rather than from a screen image.'),
+    'backs_blush': (
+        'images/mahjong/sample-backs-blush-wrapped.jpg',
+        'Hand-held blush pink mahjong tile block in protective wrap',
+        'A hand-held blush tile block, still wrapped. Wrapped samples are used to check colour '
+        'and finish; case, inserts and rule cards are specified separately.'),
+    'backs_emerald_wrapped': (
+        'images/mahjong/sample-backs-emerald-wrapped.jpg',
+        'Hand-held green translucent tile block in protective wrap',
+        'A green translucent tile block held for inspection, still wrapped. Translucency and '
+        'edge finish are reviewed on the sample before final artwork.'),
+    'faces_winter': (
+        'images/mahjong/sample-faces-winter.jpg',
+        'Custom mahjong tile faces with seasonal artwork and CRAK, BAM and DOT labels',
+        'American-style custom faces with seasonal illustrations. Labels and joker tiles belong '
+        'to that version; they are not interchangeable with a classic Chinese 144-tile specification.'),
+    'faces_rabbit': (
+        'images/mahjong/sample-faces-rabbit.jpg',
+        'Custom mahjong tile faces with dot suits and minimal line artwork',
+        'A restrained custom face treatment with dot suits on a dark background. Face artwork '
+        'is approved on a printed proof; tile count and version are confirmed separately.'),
+    'faces_scattered': (
+        'images/mahjong/sample-faces-scattered.jpg',
+        'Scattered custom mahjong tiles showing mixed suits and joker tiles',
+        'Mixed face artwork across loose tiles. Layout and suit symbols are visible here, but a '
+        'scattered arrangement is not a tile-count checklist.'),
+    'classic_suits': (
+        'images/mahjong/sample-classic-suits.jpg',
+        'Classic Chinese mahjong tile faces with character, bamboo and circle suits',
+        'Character, bamboo and circle suits with honour tiles in a classic Chinese layout. '
+        'This shows the tile families, not a complete count or a finished set.'),
 }
 
-HUB_SHOTS = [SAMPLE_PHOTOS[k] for k in ('leopard_backs', 'american_layout', 'chinese_suits')]
+# 2026-12-02：hub 从 3 张扩到 6 张，覆盖「定制花色 / 材料选样 / 边缘工艺 / 美式 / 中式 / 塑封样品」。
+HUB_SHOTS = [SAMPLE_PHOTOS[k] for k in (
+    'leopard_backs', 'material_swatches', 'edge_green',
+    'american_layout', 'chinese_suits', 'backs_blush')]
 
 HUB_FAQ = [
     ('Why is everyone in Dubai talking about mahjong?',
@@ -448,17 +515,24 @@ PAGES = [
     },
 ]
 
+# 2026-12-02：12 张新实拍分摊到 5 个子页，让每页有自己的画面，不再反复复用同几张。
 PAGE_SHOTS = {
     'custom-mahjong-sets': [SAMPLE_PHOTOS[k] for k in
-                            ('leopard_backs', 'leopard_faces', 'green_layers', 'pink_marble')],
-    'en-arabic-rule-cards': [SAMPLE_PHOTOS[k] for k in ('chinese_suits', 'american_layout')],
-    'corporate-gifting': [SAMPLE_PHOTOS[k] for k in ('blush_pearl', 'pink_marble', 'leopard_backs')],
-    'buying-guide': [SAMPLE_PHOTOS[k] for k in ('american_layout', 'chinese_suits', 'green_layers')],
-    'compliance-gcc': [SAMPLE_PHOTOS[k] for k in ('chinese_suits', 'green_layers')],
+                            ('leopard_backs', 'leopard_faces', 'material_swatches',
+                             'pearl_swatches', 'edge_green', 'edge_stripe')],
+    'en-arabic-rule-cards': [SAMPLE_PHOTOS[k] for k in
+                             ('chinese_suits', 'american_layout', 'classic_suits', 'faces_winter')],
+    'corporate-gifting': [SAMPLE_PHOTOS[k] for k in
+                          ('blush_pearl', 'pink_marble', 'backs_blush', 'backs_violet')],
+    'buying-guide': [SAMPLE_PHOTOS[k] for k in
+                     ('american_layout', 'chinese_suits', 'green_layers',
+                      'backs_emerald', 'faces_scattered')],
+    'compliance-gcc': [SAMPLE_PHOTOS[k] for k in
+                       ('chinese_suits', 'green_layers', 'backs_emerald_wrapped', 'faces_rabbit')],
 }
 
 PHOTO_SECTIONS = {
-    'custom-mahjong-sets': ('Custom tile samples', 'Face artwork, back prints and colour layers'),
+    'custom-mahjong-sets': ('Custom tile samples', 'Face artwork, back prints, material chips and layered edges'),
     'en-arabic-rule-cards': ('What the teaching card must explain', 'Chinese-style suits and honours versus American-style jokers'),
     'corporate-gifting': ('Gift presentation references', 'Coordinated artwork, pearlescent finishes and custom backs'),
     'buying-guide': ('Compare the version before the finish', 'American-style jokers, Chinese-style suits and decorative layers are different decisions'),

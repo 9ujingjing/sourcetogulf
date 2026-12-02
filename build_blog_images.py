@@ -53,6 +53,22 @@ IMG = {
     'printpress':  ('images/packaging/package-printing-press.jpg', 'Packaging printing press', 'مطبعة تغليف'),
     'ledmask':     ('images/products/led-mask.jpg', 'LED beauty mask, ready stock', 'قناع تجميل LED، مخزون جاهز'),
     'market':      ('images/market-variety.jpg', 'Wholesale market aisle', 'ممر سوق الجملة'),
+
+    # ---- 麻将定制实拍（2026-12-02 从 ~/Desktop/mahjong 脱敏导入，见 prepare_mahjong_images.py）----
+    # 只用于「定制/礼品/打样」类文章；不配到物流/服装/合规文章，避免图文不符。
+    # 图注口径与 mahjong_data.py 一致：材料样片=参考样片，塑封=样品状态，不暗示现货或成品。
+    'mj_swatches': ('images/mahjong/sample-material-swatches.jpg',
+                    'Material reference chips for custom sampling',
+                    'عيّنات مواد مرجعية لمرحلة أخذ العيّنات'),
+    'mj_edges':    ('images/mahjong/sample-layered-edge-green.jpg',
+                    'Layered edge construction on custom tile blanks',
+                    'بنية حافة طبقية على فراغات أحجار مخصّصة'),
+    'mj_faces':    ('images/mahjong/sample-faces-winter.jpg',
+                    'Custom printed tile faces awaiting approval',
+                    'أوجه أحجار مطبوعة مخصّصة بانتظار الاعتماد'),
+    'mj_backs':    ('images/mahjong/sample-backs-blush-wrapped.jpg',
+                    'Wrapped colour sample of custom tile backs',
+                    'عيّنة لون مغلّفة لظهور أحجار مخصّصة'),
 }
 
 # ---- 每页配图（slug/文件名 → 图 key 列表，2-3 张）----
@@ -85,11 +101,31 @@ FALLBACK = [
     (['skincare', 'beauty', 'cosmetic', 'packaging', 'private-label'], ['labelprint', 'printpress', 'packing']),
     (['tiktok', 'livestream', 'influencer', 'social'], ['livestream', 'samplerack', 'parcels']),
     (['robot', 'cleaning', 'drone', 'equipment', 'b2b'], ['warehouse', 'barcode', 'cartons']),
+    # 麻将/定制礼品/打样类文章 → 麻将定制实拍（关键词刻意收窄，避免误配到物流/服装文章）
+    (['mahjong', 'mah-jongg', 'tile-set', 'custom-gift', 'corporate-gifting',
+      'sampling', 'prototype', 'rule-card', 'board-game'],
+     ['mj_swatches', 'mj_edges', 'mj_faces']),
 ]
 DEFAULT_SET = ['cartons', 'packing', 'consol']
 
-# 只换 og:image、不注入正文的页面
-OG_ONLY = ['gulf-landed-cost-calculator.html']
+# 只换 og:image、不注入正文的页面。
+# 2026-12-02：麻将 hub + 5 子页（英阿共 12 页）也纳入，社交分享图从默认品牌图换成实拍；
+# 这些页由 build_mahjong.py 生成，此处只幂等替换 og/twitter meta，不碰第一个 <style>，无 sync 风险。
+OG_ONLY = {
+    'gulf-landed-cost-calculator.html': ['cartons', 'warehouse'],
+    'mahjong.html':                     ['mj_faces', 'mj_backs'],
+    'mahjong/custom-mahjong-sets.html': ['mj_swatches', 'mj_edges'],
+    'mahjong/en-arabic-rule-cards.html': ['mj_faces', 'mj_backs'],
+    'mahjong/corporate-gifting.html':  ['mj_backs', 'mj_faces'],
+    'mahjong/buying-guide.html':       ['mj_edges', 'mj_swatches'],
+    'mahjong/compliance-gcc.html':     ['mj_faces', 'mj_edges'],
+    'ar/mahjong.html':                     ['mj_faces', 'mj_backs'],
+    'ar/mahjong/custom-mahjong-sets.html': ['mj_swatches', 'mj_edges'],
+    'ar/mahjong/en-arabic-rule-cards.html': ['mj_faces', 'mj_backs'],
+    'ar/mahjong/corporate-gifting.html':  ['mj_backs', 'mj_faces'],
+    'ar/mahjong/buying-guide.html':       ['mj_edges', 'mj_swatches'],
+    'ar/mahjong/compliance-gcc.html':     ['mj_faces', 'mj_edges'],
+}
 
 M_S = '<!-- PHOTOS:START -->'
 M_E = '<!-- PHOTOS:END -->'
@@ -179,9 +215,9 @@ def main():
     # MAP：blog/<slug>.html
     for slug, keys in MAP.items():
         process('blog/%s.html' % slug, keys, do_inject=True)
-    # OG_ONLY
-    for p in OG_ONLY:
-        process(p, ['cartons', 'warehouse'], do_inject=False)
+    # OG_ONLY（页面 → 图 key，只换 og:image / twitter:image）
+    for p, keys in OG_ONLY.items():
+        process(p, keys, do_inject=False)
     # 回退：blog/ 下不在 MAP 的生成页（每日自动化新增）
     import glob
     for f in sorted(glob.glob(os.path.join(APP, 'blog', '*.html'))):

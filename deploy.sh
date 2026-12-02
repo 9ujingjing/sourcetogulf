@@ -24,10 +24,14 @@ URL="https://sourcetogulf.com"
 #                                 同步到手工页(index/about/shipping/services 等)
 #   任一步失败就中止部署,绝不带半成品上线。
 # ---------------------------------------------------------------------------
+# build_blog_images.py 是「后处理器」，必须排在所有页面生成器之后。
+# 2026-12-02 修正：原先夹在 build_daily_blog 与 build_arabic 之间，后面的
+# build_freight_calc.py 重建计算器页时会把注入的 og:image 覆盖回 og-default.jpg。
 BUILDERS="build_fx.py build_products.py build_belts.py build_ar_pages.py build_mahjong.py build_cat_products.py build_guides.py \
-build_personas.py build_solutions.py build_compare.py build_blog.py build_daily_blog.py build_blog_images.py \
+build_personas.py build_solutions.py build_compare.py build_blog.py build_daily_blog.py \
 build_answers.py build_partners.py build_ads.py build_rss.py build_arabic.py \
-build_nda.py build_freight_calc.py build_api.py build_cleaning_robots.py build_flags.py"
+build_nda.py build_freight_calc.py build_api.py build_cleaning_robots.py build_flags.py \
+build_blog_images.py"
 
 build_all() {
   local fail=0
