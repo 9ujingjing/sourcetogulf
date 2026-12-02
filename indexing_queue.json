@@ -34,7 +34,6 @@
     "https://sourcetogulf.com/ar/uae-import-guide-from-china.html",
     "https://sourcetogulf.com/bahrain-import-guide-from-china.html",
     "https://sourcetogulf.com/bahrain-sourcing-guide.html",
-    "https://sourcetogulf.com/blog/",
     "https://sourcetogulf.com/blog/china-gcc-fta-lower-import-duty.html",
     "https://sourcetogulf.com/blog/gulf-trends-2026-china-sourcing.html",
     "https://sourcetogulf.com/blog/how-to-find-a-reliable-sourcing-agent-in-china.html",
@@ -143,11 +142,14 @@
     "https://sourcetogulf.com/gulf-import-cost-index.html",
     "https://sourcetogulf.com/gulf-landed-cost-calculator.html",
     "https://sourcetogulf.com/ar/sourcing-belts.html",
-    "https://sourcetogulf.com/llms.txt",
-    "https://sourcetogulf.com/sitemap.xml",
     "https://sourcetogulf.com/sourcing-belts.html",
     "https://sourcetogulf.com/gulf-cleaning-robots.html",
-    "https://sourcetogulf.com/rss.xml"
+    "https://sourcetogulf.com/ar/blog/air-vs-sea-freight-china-gcc-small-buyer.html",
+    "https://sourcetogulf.com/blog/",
+    "https://sourcetogulf.com/blog/air-vs-sea-freight-china-gcc-small-buyer.html",
+    "https://sourcetogulf.com/llms.txt",
+    "https://sourcetogulf.com/rss.xml",
+    "https://sourcetogulf.com/sitemap.xml"
   ],
   "hashes": {
     "https://sourcetogulf.com/for-moms.html": "94d7f9a38a6c7e40c5a428e141a7f0a2",
@@ -193,7 +195,7 @@
     "https://sourcetogulf.com/blog/how-to-import-from-china-to-qatar.html": "c8a3a2254527c7f7c588b5dc490756d3",
     "https://sourcetogulf.com/blog/sourcing-for-livestream-sellers-gulf.html": "0f7ee4ba68e50a1de1a862f5059d078c",
     "https://sourcetogulf.com/blog/landed-cost-china-to-gulf-explained.html": "753006eb4517e8607df72066ddbcfcf7",
-    "https://sourcetogulf.com/blog/": "dd181557aa8053f3da2d186c4af508bd",
+    "https://sourcetogulf.com/blog/": "4ed2de04a9935cb3fdbebd09f42fb19d",
     "https://sourcetogulf.com/blog/gulf-trends-2026-china-sourcing.html": "b2ca3c08dcc7220fa9dca06ccc160907",
     "https://sourcetogulf.com/blog/sample-to-container-delivery-journey.html": "ea94a97f0623862294822e7577356e3f",
     "https://sourcetogulf.com/blog/how-to-import-from-china-to-saudi-arabia.html": "80de5f6fd98aa551f6e277b6a9728a93",
@@ -252,12 +254,12 @@
     "https://sourcetogulf.com/ar/services/sourcing-request.html": "ee6df23831e6107ce5b804b526ae0e1d",
     "https://sourcetogulf.com/services/sourcing-request.html": "8ebfe077a6f149a637f8b78b4a5e8be3",
     "https://sourcetogulf.com/pay.html": "27335cf2559dfe41c4d3777fa4919c31",
-    "https://sourcetogulf.com/llms.txt": "e61323c7864d5218b2240f097989b8e0",
+    "https://sourcetogulf.com/llms.txt": "e03b26300a7d754108d74707ad4a8e65",
     "https://sourcetogulf.com/llms-full.txt": "a463716514d4d5dacbf8fef1647a07c5",
     "https://sourcetogulf.com/order-intent.json": "9407d4a9acbbc2fa14850e94f2311995",
     "https://sourcetogulf.com/robots.txt": "c17947b937b34ba9f57ce5ede6980733",
-    "https://sourcetogulf.com/sitemap.xml": "8ff775fdf662cfe7d3f438be9a83a3f6",
-    "https://sourcetogulf.com/rss.xml": "4a7aeebd711159d110bda36ecb4eb527",
+    "https://sourcetogulf.com/sitemap.xml": "816272685a349b1fdb3872761472e420",
+    "https://sourcetogulf.com/rss.xml": "d489fac00a92d20b0a1940ddf8bed97a",
     "https://sourcetogulf.com/sourcing-belts.html": "bb768c143c42ac8ce8f62bc0aec02582",
     "https://sourcetogulf.com/belts/fujian-sportswear.html": "4dddf35d418226fa9b3fe8a3260a79d4",
     "https://sourcetogulf.com/belts/foshan-furniture.html": "ad8fa84f72c5f3d322ea4a8974fcda74",
@@ -294,6 +296,8 @@
     "https://sourcetogulf.com/ar/mahjong/custom-mahjong-sets.html": "0ba42fd4213ce924b0ce762e2254e676",
     "https://sourcetogulf.com/ar/mahjong/buying-guide.html": "be023744aa4cd47e553b65ad21978d01",
     "https://sourcetogulf.com/ar/gulf-landed-cost-calculator.html": "036aa0acda301ee8ecab82382499a409",
-    "https://sourcetogulf.com/gulf-cleaning-robots.html": "007cf4e7f8a0c5d61f117b9bec7bb236"
+    "https://sourcetogulf.com/gulf-cleaning-robots.html": "007cf4e7f8a0c5d61f117b9bec7bb236",
+    "https://sourcetogulf.com/blog/air-vs-sea-freight-china-gcc-small-buyer.html": "c8cb9faae1f586c6ae3e0917c53c46ae",
+    "https://sourcetogulf.com/ar/blog/air-vs-sea-freight-china-gcc-small-buyer.html": "a5fdbf26f2d585a8358472e3d7854fcd"
   }
 }
