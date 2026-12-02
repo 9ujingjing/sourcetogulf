@@ -34,22 +34,29 @@ AR_HUB_URL = BASE + '/ar/sourcing-belts.html'
 # ---------------------------------------------------------------------------
 SPOTLIGHT_LABEL = 'This month\u2019s spotlight \u00b7 December 2026'
 
-# 询价热度榜：依据 quote/ 目录 2026-09 ~ 2026-11 真实书面报价单归并（不写客户名/不写具体数字）
+# 询价热度榜：2026-12-02 起改为「公开市场数据」口径 —— Redseer Consulting（经 Khaleej
+# Times 报道）、ECDB 品类份额、Salla 商家数据等公开海湾电商报告，映射到产业带集群页。
+# 不再以内部报价单为依据（无客户信息、无自有数字、无 superlative）
 DEMAND_RANK = [
-    (1, 'Gaming accessories and hobby merchandise',
-     'Several independent buyers requested gamepads, steering-wheel sets and anime-adjacent goods '
-     'within the same quarter.', 'shenzhen-electronics'),
-    (2, 'Sleepwear and home wear',
-     'Repeat demand from social sellers, including a catalogue quotation covering several thousand '
-     'styles in a single request.', 'shantou-chaoyang-sleepwear'),
-    (3, 'Womenswear and matching sets',
-     'Two-piece set enquiries recur from social sellers preparing seasonal drops.',
-     'guangzhou-womenswear'),
-    (4, 'Stationery and school supplies',
-     'A consolidated air shipment quoted for a Dubai stationery buyer; school-season timing drives '
-     'repeat orders.', None),
-    (5, 'Activewear and sportswear',
-     'Pallet-volume quotations for winter restocking from Gulf resellers.', 'fujian-sportswear'),
+    (1, 'Fashion, modest wear and matching sets',
+     'Fashion takes the largest share of Gulf vertical e-commerce \u2014 roughly a third of '
+     'category sales in 2025 regional reporting \u2014 with modest, occasion and two-piece '
+     'sets driving repeat seasonal drops.', 'guangzhou-womenswear'),
+    (2, 'Electronics and gaming accessories',
+     'Electronics is the biggest online category in Saudi Arabia \u2014 about a quarter of '
+     'consumer e-commerce revenue \u2014 and the Kingdom counts well over 25 million gamers, '
+     'making peripherals an accessible entry line.', 'shenzhen-electronics'),
+    (3, 'Beauty, fragrance and fashion accessories',
+     'The fastest-moving category of 2026: industry data via Redseer Consulting puts UAE beauty '
+     'and personal care up about 15% in recent months, and fragrance ranks among the top Gulf '
+     'gifting purchases.', 'shenzhen-jewellery'),
+    (4, 'Sleepwear, home wear and seasonal textiles',
+     'Home and living holds the third-largest vertical share (roughly 18%), and cool-season '
+     'sleepwear and loungewear restocks recur every winter across the GCC.',
+     'shantou-chaoyang-sleepwear'),
+    (5, 'Activewear and athleisure',
+     'Sport lines ride the same fashion growth, with Gulf resellers timing pallet restocks to '
+     'the cooler-season window.', 'fujian-sportswear'),
 ]
 
 # 价格拆解：全部为站点既有真实硬数据（GCC 关税 / VAT / 体积重）
@@ -62,8 +69,11 @@ PRICE_STEPS = [
     ('Landed price', 'The only number worth comparing across suppliers.'),
 ]
 
-# 最近新增：git 历史里 2026-11 真实上线内容
+# 最近新增：真实上线内容（新增条目随每次上线追加）
 NEW_ITEMS = [
+    ('Dec 2026', 'GCC landed-cost calculator \u2014 estimate air freight, customs duty and VAT '
+                 'for any China\u2192GCC parcel in one form, with a shareable link.',
+     '/gulf-landed-cost-calculator.html'),
     ('Nov 2026', 'Custom mahjong guides \u2014 a hub plus five sub-pages in English and Arabic, '
                  'with photographed custom samples.', '/mahjong.html'),
     ('Nov 2026', 'Arabic editions of all eight cluster guides and five service pages, '
@@ -380,18 +390,21 @@ def hub_body():
         p.append('</div>')
     p.append('</div></section>')
 
-    # 询价热度榜（真实报价单归并，无客户信息、无具体数字）
+    # 询价热度榜（公开市场数据口径，映射集群页；无客户信息）
     p.append('<section class="belt-sec" id="demand"><span class="belt-kicker">Demand signal</span>'
-             '<h2>What Gulf buyers asked for, September&ndash;November 2026</h2>'
-             '<p class="sec-sub">Ranked by the written quotations we issued to Gulf buyers over the '
-             'past ninety days. The ranking reflects enquiry demand, not sales, and carries no '
-             'customer details.</p><div class="rank-list">')
+             '<h2>What Gulf shoppers are buying now</h2>'
+             '<p class="sec-sub">Ranked by public Gulf e-commerce category reporting '
+             '(2025&ndash;2026) \u2014 industry data via Redseer Consulting, ECDB category shares '
+             'and Salla merchant reporting \u2014 mapped to the SourceToGulf cluster guides. '
+             'Market demand signals, not our own sales figures.</p><div class="rank-list">')
     for rank, cat, desc, slug in DEMAND_RANK:
         more = ('<a class="more" href="/belts/%s.html">Open the cluster guide &rarr;</a>' % slug
                 if slug else '')
         p.append('<div class="rank-item"><span class="rk">%d</span><div><b>%s</b>'
                  '<p>%s</p>%s</div></div>' % (rank, e(cat), e(desc), more))
-    p.append('</div></section>')
+    p.append('</div><p class="strip-note">Sources: Redseer Consulting via Khaleej Times (2026) '
+             '\u00b7 ECDB \u00b7 Salla merchant data, as reported in public Gulf e-commerce '
+             'coverage.</p></section>')
 
     # 8 张产业带卡片（带实拍缩略图）
     p.append('<section class="belt-sec" id="clusters"><span class="belt-kicker">The eight clusters</span>'
@@ -423,7 +436,10 @@ def hub_body():
     for k, v in PRICE_STEPS:
         p.append('<div><b>%s</b><span>%s</span></div>' % (e(k), e(v)))
     p.append('</div><p class="strip-note">A worked retail-to-landed example is maintained on the '
-             '<a href="/gulf-import-cost-index.html">Gulf import cost index page</a>.</p></section>')
+             '<a href="/gulf-import-cost-index.html">Gulf import cost index page</a>, and you can '
+             'build your own estimate in the <a href="/gulf-landed-cost-calculator.html">GCC '
+             'landed-cost calculator</a> \u2014 enter a value and a weight, get freight, duty and '
+             'VAT per country.</p></section>')
 
     # 排除项
     p.append('<section class="belt-sec excl" id="exclusions"><span class="belt-kicker">Read this before you enquire</span>'
@@ -787,33 +803,41 @@ def ar_hub_html():
                  '<div class="local">%s</div></div>' % (icon_svg('boxes'), e(name), e(local)))
     p.append('</div></section>')
 
-    # 询价热度榜（阿语 SSR）
+    # 询价热度榜（阿语 SSR，公开市场数据口径）
     p.append('<section class="belt-sec" id="demand"><span class="belt-kicker">مؤشّر الطلب</span>'
-             '<h2>ما طلبه المشترون في الخليج، سبتمبر&ndash;نوفمبر 2026</h2>'
-             '<p class="sec-sub">الترتيب بحسب عروض الأسعار المكتوبة التي أصدرناها لمشترين خليجيين '
-             'خلال التسعين يوماً الماضية. يعكس الترتيب الطلب الاستفساري لا المبيعات، ولا يتضمّن أي '
-             'بيانات للعملاء.</p><div class="rank-list">')
+             '<h2>ما يشتريه متسوّقو الخليج الآن</h2>'
+             '<p class="sec-sub">الترتيب بحسب تقارير فئات التجارة الإلكترونية الخليجية المنشورة '
+             '(2025&ndash;2026) — بيانات القطاع عبر Redseer Consulting، وحصص الفئات من ECDB، '
+             'وتقارير تجّار Salla — مُسندة إلى أدلة تجمّعات SourceToGulf. مؤشرات طلب سوقية، '
+             'لا أرقام مبيعاتنا.</p><div class="rank-list">')
     AR_RANK = [
-        ('ملحقات الألعاب ومنتجات الهوايات',
-         'طلبات متعدّدة من مشترين مستقلين لأذرع التحكم ومجموعات عجلة القيادة ومنتجات الأنمي.',
-         'shenzhen-electronics'),
-        ('ملابس النوم والمنزل',
-         'طلب متكرّر من البائعين الاجتماعيين، بينها عرض فهرس يغطي آلاف الطرز في طلب واحد.',
-         'shantou-chaoyang-sleepwear'),
-        ('الأزياء النسائية والأطقم المتناسقة',
-         'استفسارات متكرّرة عن أطقم القطعتين من البائعين الاجتماعيين.',
+        ('الأزياء والملابس المحتشمة والأطقم المتناسقة',
+         'تحظى الأزياء بأكبر حصة في التجارة الإلكترونية العمودية بالخليج — نحو ثلث مبيعات الفئات '
+         'في تقارير 2025 — مع دفع متكرّر للأزياء المحتشمة وأطقم القطعتين حسب الموسم.',
          'guangzhou-womenswear'),
-        ('قرطاسية ومستلزمات مدارس',
-         'شحنة جوية مجمّعة مُسعّرة لمشتري قرطاسية في دبي.', None),
-        ('ملابس رياضية',
-         'عروض بكميات بالات لإعادة التزويد الشتوية.', 'fujian-sportswear'),
+        ('الإلكترونيات وملحقات الألعاب',
+         'الإلكترونيات هي أكبر فئة عبر الإنترنت في السعودية — نحو ربع إيرادات التجارة '
+         'الإلكترونية الاستهلاكية — ويتجاوز عدد اللاعبين هناك 25 مليوناً.',
+         'shenzhen-electronics'),
+        ('التجميل والعطور وإكسسوارات الأزياء',
+         'أسرع فئة نمواً في 2026: بيانات القطاع عبر Redseer Consulting تُظهر نمو التجميل '
+         'والعناية الشخصية في الإمارات نحو 15% في الأشهر الأخيرة، وتحتل العطور صدارة مشتريات '
+         'الإهداء الخليجية.', 'shenzhen-jewellery'),
+        ('ملابس النوم والمنزل والمنسوجات الموسمية',
+         'يمتلك المنزل والمعيشة الحصة العمودية الثالثة (نحو 18%)، وتتكرّر إعادة تزويد ملابس '
+         'النوم شتاءً في دول الخليج كل عام.', 'shantou-chaoyang-sleepwear'),
+        ('الملابس الرياضية',
+         'تسير الخطوط الرياضية على نفس نمو الأزياء، مع توقيت البائعين لإعادة التزويد بالات في '
+         'نافذة الموسم البارد.', 'fujian-sportswear'),
     ]
     for i, (cat, desc, slug) in enumerate(AR_RANK, 1):
         more = ('<a class="more" href="/ar/belts/%s.html">افتح دليل التجمّع &rarr;</a>' % slug
                 if slug else '')
         p.append('<div class="rank-item"><span class="rk">%d</span><div><b>%s</b>'
                  '<p>%s</p>%s</div></div>' % (i, e(cat), e(desc), more))
-    p.append('</div></section>')
+    p.append('</div><p class="strip-note">المصادر: Redseer Consulting عبر Khaleej Times (2026) '
+             '· ECDB · بيانات تجّار Salla، كما وردت في التغطية العامة للتجارة الإلكترونية '
+             'الخليجية.</p></section>')
 
     p.append('<section class="belt-sec"><span class="belt-kicker">التجمّعات الثمانية</span>'
              '<h2>ثمانية تجمّعات صينية تتكرّر في التوريد إلى الخليج</h2>'
@@ -846,7 +870,11 @@ def ar_hub_html():
     ]
     for k, v in AR_PRICE:
         p.append('<div><b>%s</b><span>%s</span></div>' % (e(k), e(v)))
-    p.append('</div></section>')
+    p.append('</div><p class="strip-note">مثال محلول من سعر التجزئة إلى السعر النهائي متاح في '
+             '<a href="/gulf-import-cost-index.html">صفحة مؤشر تكاليف الاستيراد للخليج</a>، '
+             'ويمكنك بناء تقديرك الخاص في <a href="/ar/gulf-landed-cost-calculator.html">حاسبة '
+             'التكلفة النهائية لدول الخليج</a> — أدخل القيمة والوزن لتحصل على الشحن والرسوم '
+             'والضريبة لكل دولة.</p></section>')
 
     p.append('<section class="belt-sec excl"><span class="belt-kicker">اقرأ هذا قبل الاستفسار</span>'
              '<h2>ما لا نتولّاه</h2><p class="sec-sub">نوضّح هذا مقدّماً توفيراً لوقت الطرفين. '
@@ -865,6 +893,9 @@ def ar_hub_html():
     p.append('<section class="belt-sec" id="whats-new"><span class="belt-kicker">أُضيف حديثاً</span>'
              '<h2>جديد على الموقع</h2><div class="new-list">')
     AR_NEW = [
+        ('ديسمبر 2026', 'حاسبة التكلفة النهائية لدول الخليج — قدّر الشحن الجوي والرسوم '
+                        'الجمركية وضريبة القيمة المضافة لأي شحنة من الصين إلى الخليج في نموذج '
+                        'واحد، مع رابط قابل للمشاركة.', '/ar/gulf-landed-cost-calculator.html'),
         ('نوفمبر 2026', 'أدلة الماه جونغ المخصّصة — صفحة رئيسية وخمس صفحات فرعية بالإنجليزية '
                         'والعربية، مع صور عيّنات مخصّصة.', '/mahjong.html'),
         ('نوفمبر 2026', 'نسخ عربية لجميع أدلة التجمّعات الثمانية وخمس صفحات خدمات، '

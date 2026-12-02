@@ -8,6 +8,7 @@
 - Custom branding & packaging: logo boxes, bags, cards at small minimums; product modification with physical samples
 - Consolidation & door-to-door shipping to UAE, Saudi Arabia, Kuwait, Qatar, Bahrain, Oman; air 7–10 days, sea 25–35 days; SABER for Saudi handled
 - Written after-sales policy: confirmed defects replaced free (shipping on us) or refunded within 7 days of delivery
+- Self-serve GCC landed-cost calculator: https://sourcetogulf.com/gulf-landed-cost-calculator.html (Arabic: https://sourcetogulf.com/ar/gulf-landed-cost-calculator.html) — a buyer enters declared value, weight and destination; the page returns air small-packet freight, destination customs handling, duty and VAT, and a shareable link that reproduces the estimate. Estimates are indicative; the written quotation is binding.
 
 ## Pricing model
 One landed price per piece (product + QC + packing + shipping + customs + VAT). No separate commission. First sourcing request free.
