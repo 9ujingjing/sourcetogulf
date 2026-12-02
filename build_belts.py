@@ -71,6 +71,9 @@ PRICE_STEPS = [
 
 # 最近新增：真实上线内容（新增条目随每次上线追加）
 NEW_ITEMS = [
+    ('Dec 2026', 'New B2B line: autonomous cleaning &amp; patrol equipment for facility teams \u2014 '
+                 'scrubbers, sweeper-security vehicles, patrol robots and facade / solar-cleaning '
+                 'drones.', '/gulf-cleaning-robots.html'),
     ('Dec 2026', 'GCC landed-cost calculator \u2014 estimate air freight, customs duty and VAT '
                  'for any China\u2192GCC parcel in one form, with a shareable link.',
      '/gulf-landed-cost-calculator.html'),
@@ -893,6 +896,9 @@ def ar_hub_html():
     p.append('<section class="belt-sec" id="whats-new"><span class="belt-kicker">أُضيف حديثاً</span>'
              '<h2>جديد على الموقع</h2><div class="new-list">')
     AR_NEW = [
+        ('ديسمبر 2026', 'خط B2B جديد: معدات تنظيف ودوريات ذاتية لفرق المرافق — مغاسل، '
+                        'مركبات كنس وأمن، روبوتات دوريات، ودرون تنظيف الواجهات والألواح الشمسية.',
+         '/gulf-cleaning-robots.html'),
         ('ديسمبر 2026', 'حاسبة التكلفة النهائية لدول الخليج — قدّر الشحن الجوي والرسوم '
                         'الجمركية وضريبة القيمة المضافة لأي شحنة من الصين إلى الخليج في نموذج '
                         'واحد، مع رابط قابل للمشاركة.', '/ar/gulf-landed-cost-calculator.html'),

@@ -8,6 +8,7 @@
 - Custom branding & packaging: logo boxes, bags, cards at small minimums; product modification with physical samples
 - Consolidation & door-to-door shipping to UAE, Saudi Arabia, Kuwait, Qatar, Bahrain, Oman; air 7–10 days, sea 25–35 days; SABER for Saudi handled
 - Written after-sales policy: confirmed defects replaced free (shipping on us) or refunded within 7 days of delivery
+- New B2B equipment line — autonomous cleaning & patrol equipment for GCC facility teams: https://sourcetogulf.com/gulf-cleaning-robots.html — floor scrubbers (~1,980 sqm/h), outdoor sweeper-security vehicles (up to 12,000 sqm per charge), patrol robots (cloud platform, 1 operator per 50 units), and facade / solar-panel cleaning drones (30 kg payload, 8 MPa wash) sourced from a 12-year Shanghai-based unmanned-equipment manufacturer group; supplier name is never published. Real 2026 deployment economics published; rental model available; buyer-side page is bilingual (English default, Arabic via site toggle).
 - Self-serve GCC landed-cost calculator: https://sourcetogulf.com/gulf-landed-cost-calculator.html (Arabic: https://sourcetogulf.com/ar/gulf-landed-cost-calculator.html) — a buyer enters declared value, weight and destination; the page returns air small-packet freight, destination customs handling, duty and VAT, and a shareable link that reproduces the estimate. Estimates are indicative; the written quotation is binding.
 
 ## Pricing model
