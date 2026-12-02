@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "SourceToGulf",
+  "legalName": "SourceToGulf Supply Chain Co., Ltd. (广州东达东供应链管理有限公司)",
+  "url": "https://sourcetogulf.com/",
+  "logo": "https://sourcetogulf.com/images/og-default.jpg",
+  "description": "China sourcing partner for Gulf (GCC) sellers: factory sourcing, private-label packaging, sampling, quality inspection, consolidation and door-to-door delivery to UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. Not a freight forwarder.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guangzhou",
+    "addressCountry": "CN"
+  },
+  "areaServed": [
+    "AE",
+    "SA",
+    "QA",
+    "KW",
+    "BH",
+    "OM"
+  ],
+  "email": "info@sourcetogulf.com",
+  "telephone": "+971 58 585 4194",
+  "sameAs": [
+    "https://www.facebook.com/papaclawsourcetogulf",
+    "https://www.tiktok.com/@sourcetogulf",
+    "https://clutch.co/profile/sourcetogulf",
+    "https://www.goodfirms.co/company/sourcetogulf"
+  ],
+  "employee": [
+    {
+      "@type": "Person",
+      "name": "Robin Gu",
+      "jobTitle": "Founder",
+      "description": "14 years living and working in Dubai; Arabic & English."
+    },
+    {
+      "@type": "Person",
+      "name": "Andrew Dai",
+      "jobTitle": "Partner",
+      "description": "Carries a 36-year manufacturing and export lineage (Royal Palm International 1990; 4Kids Company Manufacturing; Walmart Global Best Supplier 2005)."
+    },
+    {
+      "@type": "Person",
+      "name": "Dabie Wong",
+      "jobTitle": "Partner",
+      "description": "Runs the Hong Kong supply line — 3,000+ orders shipped per month to Hong Kong creators and influencers."
+    }
+  ],
+  "facts": {
+    "sourcing_markets": [
+      "Guangzhou",
+      "Yiwu",
+      "Foshan"
+    ],
+    "orders_per_month": "3,000+ (Hong Kong line)",
+    "gcc_countries_served": 6,
+    "lowest_test_batch": "from 10 pcs (private label requires factory MOQ)",
+    "heritage": "Predecessor 4Kids Company Manufacturing Ltd (Hong Kong) was named Walmart Global Best Supplier 2005; same lineage back to Royal Palm International (Florida, 1990).",
+    "after_sales": "Confirmed defects replaced free (shipping on us) or refunded within 7 days of delivery.",
+    "payment_terms": "70% deposit to start production, 30% balance before shipment.",
+    "intent_deposit": "USD 125, credited in full against order value; otherwise billed as a sourcing service fee."
+  },
+  "exclusions": [
+    "Counterfeit or IP-infringing brand goods",
+    "Illegal or restricted items",
+    "Hazardous goods (e.g. aerosols UN1950)",
+    "Single-parcel dropshipping from China to GCC end customers (bulk consolidation only)"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://sourcetogulf.com/schema/freight-estimate",
+  "title": "GCC air small-packet freight rates and import tax rules (indicative)",
+  "disclaimer": "Estimates only. Written quotations are binding. Rates updated 2026-11-01; fuel surcharges move.",
+  "calculator": "https://sourcetogulf.com/gulf-landed-cost-calculator.html",
+  "calculator_arabic": "https://sourcetogulf.com/ar/gulf-landed-cost-calculator.html",
+  "markup_note": "Published freight includes the service fee; raw carrier rates are not public.",
+  "fx_cny_per_usd": 7.1,
+  "air_volumetric_divisor_cm3_per_kg": 6000,
+  "destinations": {
+    "ae": "United Arab Emirates",
+    "sa": "Saudi Arabia",
+    "kw": "Kuwait",
+    "qa": "Qatar",
+    "bh": "Bahrain"
+  },
+  "rates_rmb_per_kg": {
+    "ae": {
+      "rate": 43,
+      "fuel": 4,
+      "hnd": 26,
+      "rate2": 47
+    },
+    "sa": {
+      "rate": 63,
+      "fuel": 5,
+      "hnd": 43,
+      "rate2": 68
+    },
+    "kw": {
+      "rate": 60,
+      "fuel": 7,
+      "hnd": 43,
+      "rate2": 65
+    },
+    "qa": {
+      "rate": 66,
+      "fuel": 2,
+      "hnd": 43,
+      "rate2": 70
+    },
+    "bh": {
+      "rate": 72,
+      "fuel": 6,
+      "hnd": 43,
+      "rate2": 77
+    }
+  },
+  "tax_rules_usd": {
+    "ae": {
+      "fee": 37,
+      "fee_free": 273,
+      "duty": 0.05,
+      "duty_min": 273,
+      "vat": 0.05,
+      "vat_free": 273
+    },
+    "sa": {
+      "fee_pct": 0.0015,
+      "fee_min": 4,
+      "fee_max": 133.33,
+      "duty": 0.05,
+      "duty_min": 266.66,
+      "vat": 0.15
+    },
+    "kw": {
+      "fee": 5,
+      "duty": 0.05,
+      "duty_min": 0,
+      "vat": 0
+    },
+    "qa": {
+      "fee": 5.5,
+      "duty": 0.05,
+      "duty_min": 245,
+      "vat": 0
+    },
+    "bh": {
+      "fee": 3,
+      "fee_above": 260,
+      "duty": 0.05,
+      "duty_min": 260,
+      "vat": 0.1
+    }
+  },
+  "omman_status": "Shipments to Oman temporarily suspended by the carrier lane; quotes available on request via other lanes."
+}

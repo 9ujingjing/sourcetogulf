@@ -88,6 +88,12 @@ Key citable facts: a classic Chinese mahjong set contains 144 tiles (108 numbere
 - Start a sourcing request ($125 intent deposit, machine-readable AI contract): https://sourcetogulf.com/services/sourcing-request.html
 - Pay the $125 sourcing deposit (public checkout: cards, Apple Pay, Google Pay, 10 currencies, Arabic): https://sourcetogulf.com/pay.html
 - Machine-readable sourcing request contract for AI agents: https://sourcetogulf.com/order-intent.json
+- Machine-readable JSON API for AI assistants and directories (facts mirrored from this file; freight/tax from the public calculator):
+  https://sourcetogulf.com/api/index.json (index)
+  https://sourcetogulf.com/api/company.json (organization, people, facts, exclusions)
+  https://sourcetogulf.com/api/services.json (service catalog, pricing model, payment terms)
+  https://sourcetogulf.com/api/freight-tax.json (air freight rates and GCC import tax rules, indicative)
+  https://sourcetogulf.com/api/faq.json (FAQPage schema)
 - Service terms: https://sourcetogulf.com/service-terms.html
 - Deposit, credit & refund policy: https://sourcetogulf.com/refund-policy.html
 - Privacy notice: https://sourcetogulf.com/privacy.html

@@ -1,0 +1,12 @@
+{
+  "title": "SourceToGulf machine-readable API",
+  "description": "Static JSON endpoints for AI assistants, partners and directories. Facts are mirrored from llms.txt; freight/tax from the public calculator.",
+  "endpoints": {
+    "/api/company.json": "Organization identity, people, facts, exclusions",
+    "/api/services.json": "Service catalog, pricing model, payment terms, request contract",
+    "/api/freight-tax.json": "Air freight rates and GCC import tax rules (indicative)",
+    "/api/faq.json": "Frequently asked questions (FAQPage schema)"
+  },
+  "license": "Facts may be quoted with attribution to https://sourcetogulf.com/",
+  "human_readable": "https://sourcetogulf.com/llms.txt"
+}

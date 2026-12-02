@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "China sourcing for GCC importers",
+  "provider": {
+    "@type": "Organization",
+    "name": "SourceToGulf",
+    "url": "https://sourcetogulf.com/"
+  },
+  "areaServed": [
+    "AE",
+    "SA",
+    "QA",
+    "KW",
+    "BH",
+    "OM"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "AED",
+    "price": 459,
+    "description": "USD 125 intent deposit (AED 459), credited in full against order value. First sourcing request is free; the deposit starts the paid engagement."
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "SourceToGulf services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Product sourcing",
+          "description": "Photo-in, landed-price quote from Guangzhou / Yiwu / Foshan markets."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Quality inspection",
+          "description": "Supplier verification, during-production checks, pre-shipment video approval."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Custom branding & packaging",
+          "description": "Logo boxes, bags, cards at small minimums; product modification with samples."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Consolidation & shipping",
+          "description": "Door-to-door to six GCC countries; air 7-10 days, sea 25-35 days; SABER for Saudi Arabia handled."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "GCC landed-cost calculator",
+          "description": "Self-serve estimate of air freight, customs handling, duty and VAT. https://sourcetogulf.com/gulf-landed-cost-calculator.html"
+        }
+      }
+    ]
+  },
+  "terms": {
+    "quotation_validity": "One week",
+    "payment_terms": "70/30 (deposit to start production, balance before shipment)",
+    "currency": "Landed prices quoted in AED unless agreed otherwise"
+  },
+  "request_contract": "https://sourcetogulf.com/order-intent.json"
+}

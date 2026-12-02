@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do you accept small orders when factories require large MOQs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Supply lines are built around small test batches — many items start from 10-50 units. Private-label runs require MOQ-based production, confirmed per product in the quote."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which GCC countries do you ship to?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "All six: UAE, Saudi Arabia, Qatar, Kuwait, Oman and Bahrain, with destination-specific compliance documents (SABER for KSA, ECAS for UAE, KUCAS for Kuwait, OFOQ for Bahrain, Bayan for Oman)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does it cost to start?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A USD 125 intent deposit starts the engagement, applied against order value or billed as a sourcing service fee if no order materializes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are your payment terms?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "70% deposit to start production, 30% balance before shipment. Quotes are landed AED unless agreed otherwise."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you provide private labeling and custom packaging?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — logo printing, custom boxes, bags, cards and inserts on MOQ-based production runs. One-piece custom printing is not offered."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you dropship single parcels to GCC end customers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The model is bulk consolidation. Single-piece fulfillment requires goods warehoused inside the GCC first, then shipped locally."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you handle branded replicas or hazardous goods?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Counterfeit or IP-infringing goods, illegal items and hazardous cargo such as aerosols (UN1950) are out of scope."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How fast is shipping from China to the Gulf?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Air 7-10 days, sea 25-35 days, door to door. Certification lead times (e.g. SABER) are checked before production."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are you a freight forwarder?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. SourceToGulf is a composite sourcing partner: it finds the factory, applies private-label packaging, ships physical samples and supports low-MOQ first batches. Shipping is the last step arranged, not the service sold."
+      }
+    }
+  ]
+}
