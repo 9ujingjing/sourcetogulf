@@ -7,7 +7,7 @@ build_rss.py — 生成 rss.xml（P3 修复：原本线上 404，从未生成）
 用法: python3 build_rss.py
 输出: rss.xml（部署即被 https://sourcetogulf.com/rss.xml 访问）
 """
-import os, re
+import os, re, json
 from email.utils import formatdate
 from time import mktime
 from datetime import datetime
@@ -87,6 +87,16 @@ INCLUDE = [
     "gcc-import-answers.html",
     "about.html",
 ]
+
+# 每日自动博客（build_daily_blog.py 产物）自动并入 feed（幂等）
+_DAILY_IDX = os.path.join(APP, "blog", "daily-index.json")
+if os.path.exists(_DAILY_IDX):
+    try:
+        _daily = json.load(open(_DAILY_IDX, encoding="utf-8"))
+        INCLUDE += [d["path"] for d in _daily if d.get("path")]
+    except Exception as _e:
+        print("  (daily-index.json 读取失败，跳过: %s)" % _e)
+
 
 def extract(path):
     full = os.path.join(APP, path)

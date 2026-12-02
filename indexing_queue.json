@@ -143,11 +143,11 @@
     "https://sourcetogulf.com/gulf-import-cost-index.html",
     "https://sourcetogulf.com/gulf-landed-cost-calculator.html",
     "https://sourcetogulf.com/ar/sourcing-belts.html",
-    "https://sourcetogulf.com/gulf-cleaning-robots.html",
     "https://sourcetogulf.com/llms.txt",
-    "https://sourcetogulf.com/rss.xml",
     "https://sourcetogulf.com/sitemap.xml",
-    "https://sourcetogulf.com/sourcing-belts.html"
+    "https://sourcetogulf.com/sourcing-belts.html",
+    "https://sourcetogulf.com/gulf-cleaning-robots.html",
+    "https://sourcetogulf.com/rss.xml"
   ],
   "hashes": {
     "https://sourcetogulf.com/for-moms.html": "94d7f9a38a6c7e40c5a428e141a7f0a2",
@@ -257,7 +257,7 @@
     "https://sourcetogulf.com/order-intent.json": "9407d4a9acbbc2fa14850e94f2311995",
     "https://sourcetogulf.com/robots.txt": "c17947b937b34ba9f57ce5ede6980733",
     "https://sourcetogulf.com/sitemap.xml": "8ff775fdf662cfe7d3f438be9a83a3f6",
-    "https://sourcetogulf.com/rss.xml": "43f89954a3fa73d9bfbd8238b9d9625b",
+    "https://sourcetogulf.com/rss.xml": "4a7aeebd711159d110bda36ecb4eb527",
     "https://sourcetogulf.com/sourcing-belts.html": "bb768c143c42ac8ce8f62bc0aec02582",
     "https://sourcetogulf.com/belts/fujian-sportswear.html": "4dddf35d418226fa9b3fe8a3260a79d4",
     "https://sourcetogulf.com/belts/foshan-furniture.html": "ad8fa84f72c5f3d322ea4a8974fcda74",
@@ -294,6 +294,6 @@
     "https://sourcetogulf.com/ar/mahjong/custom-mahjong-sets.html": "0ba42fd4213ce924b0ce762e2254e676",
     "https://sourcetogulf.com/ar/mahjong/buying-guide.html": "be023744aa4cd47e553b65ad21978d01",
     "https://sourcetogulf.com/ar/gulf-landed-cost-calculator.html": "036aa0acda301ee8ecab82382499a409",
-    "https://sourcetogulf.com/gulf-cleaning-robots.html": "d18ec8941789d012a00e35f097490505"
+    "https://sourcetogulf.com/gulf-cleaning-robots.html": "007cf4e7f8a0c5d61f117b9bec7bb236"
   }
 }
