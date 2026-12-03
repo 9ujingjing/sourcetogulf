@@ -191,5 +191,6 @@ The same team now operates SourceToGulf, applying 36 years of multi-supplier qua
 
 <!-- DAILY-BLOG:START -->
 ## Daily blog (English + Arabic SSR, auto-published)
+- 2026-12-03 — Saudi SABER vs UAE ECAS: One Batch, Two Compliance Paths (2026): https://sourcetogulf.com/blog/saber-vs-ecas-saudi-uae-compliance-paths.html (Arabic: https://sourcetogulf.com/ar/blog/saber-vs-ecas-saudi-uae-compliance-paths.html) — The same carton faces two different rulebooks. Saudi Arabia requires a shipment certificate for every batch via SABER (SAR 350 per batch, all products since October 2025) on top of a one-year product certificate. The UAE certifies regulated categories once a year under ECAS (MoIAT) with no per-shipment certificate for general goods. A side-by-side decision guide.
 - 2026-12-02 — Air vs Sea Freight From China to the GCC: Which Should a Small Buyer Choose? (2026): https://sourcetogulf.com/blog/air-vs-sea-freight-china-gcc-small-buyer.html (Arabic: https://sourcetogulf.com/ar/blog/air-vs-sea-freight-china-gcc-small-buyer.html) — Air (7-10 days, charged on volumetric weight divided by 6,000) or sea (25-35 days, 1 CBM LCL minimum)? A decision guide for small Gulf orders: chargeable-weight math you can run yourself, duty and VAT facts, SABER timing, and the hybrid air-sea split we run for small buyers.
 <!-- DAILY-BLOG:END -->
