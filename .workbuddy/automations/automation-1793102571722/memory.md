@@ -1,5 +1,17 @@
 # STG 站点每周活跃维护 — 执行记录
 
+## 2026-12-07 (第 2 次)
+
+- **健康**: 4 核心页 + 2 改动页 全 200 ✓
+- **引用变化 (对比 11-16 基线)**:
+  - "china sourcing agent UAE small MOQ private label" → sourcetogulf.com **跌出前 5** (基线为 partners.html #2); 前 5 被 hisourcing/chinasourcingsupport 等占据
+  - 当周主题 "SABER ECAS Saudi UAE compliance paths China sourcing" → 未进前 5 (中文合规/物流站占据)
+  - 注: 本次搜索返回中文源居多, 供下周再对比
+- **本周更新**: 白五页 (11-27 已过) 横条改"已结束+空运补货+转向斋月 2027"口径; 斋月页横条 11月样品月→12月生产月; 两页 byline 刷 7 Dec; sitemap 两页 lastmod 2026-11-16→2026-12-07
+- **部署**: 成功, IndexNow 4 URL 推送 HTTP 200, 线上新横条已验证
+- **发现**: ①阿语斋月页 (ar/blog/ramadan-2027) 没有 checked 横条, 与 EN 页不一致 — 下周补; ②sitemap 手改区 (DAILY-BLOG 标记块外) 不会被构建链覆盖, lastmod 可直接改; ③deploy.sh 会 git add -A, 工作区遗留的 growth/ 台账收尾会随周报 commit 一起入库 (本次已验证无害)
+- **下周建议**: 补阿语斋月页横条; 观察主查询排名是否回升, 连续两周跌出前 5 则需诊断
+
 ## 2026-11-16 (第 1 次, 基线首跑)
 
 - **健康**: 4 页 (主页/solutions/blog/ar) 全部 200 ✓
