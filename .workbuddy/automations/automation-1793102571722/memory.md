@@ -1,5 +1,16 @@
 # STG 站点每周活跃维护 — 执行记录
 
+## 2026-12-14 (第 3 次)
+
+- **健康**: 4 核心页全 200 ✓; AR 斋月页部署后线上 200 ✓
+- **引用变化 (对比 12-07)**:
+  - "china sourcing agent UAE small MOQ private label" → **连续第 2 周跌出前 5** (前 5: chinasourcingsupport/hisourcing×2/greetbuy/sourcingagentchina.org, 全中文站) — 触发上周设定的"连续两周跌出→需诊断"条件
+  - 当周主题 "air vs sea freight China GCC small buyer December deadline" → 未进前 5 (前 5 全为中文物流站: 8ship/ontaskksa/mid-trans 等); Clutch 档案两查询均未出现
+- **本周更新**: AR 斋月页补 checked 横条 (14 Dec 2026) + kicker 10月→12月 + byline 刷新 (上周遗留建议, EN/AR 横条现已对齐); sitemap 该页 lastmod 2026-10-20→2026-12-14; 季节页横条 7 Dec checked 未超 2 周未动
+- **部署**: 成功, IndexNow 5 URL HTTP 200 (含 outreach/backlink-audit-2026-12-09 等工作区遗留台账页随 add -A 入库, 沿用上周验证无害模式)
+- **工程坑 (确认第 1 周记录同样适用 build_arabic)**: 单跑 build_arabic.py 会出现 22 个 AR 页假 diff (导航内文 AR↔EN 翻转), 跑 sync_header_footer.py 后消失 — 验证净 diff 前必须先跑 sync
+- **下周建议**: ①主查询排名诊断 (连续两周跌出前 5): 查 partners.html 内链/外链锚文本是否仍匹配该查询, 考虑补一条 EN 空运vs海运博客内链; ②搜索引擎返回中文源居多的问题仍在, 可换英文代理环境复测一次再定论
+
 ## 2026-12-07 (第 2 次)
 
 - **健康**: 4 核心页 + 2 改动页 全 200 ✓
