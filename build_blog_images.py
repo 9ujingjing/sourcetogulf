@@ -85,6 +85,7 @@ MAP = {
     'why-china-dropshipping-gcc-doesnt-work': ['parcels', 'warehouse', 'blackboxes'],
     'ramadan-2027-china-sourcing-calendar': ['lantern', 'ramlights', 'ramset'],
     'sourcing-agent-cost-gulf-2026': ['labels', 'barcode', 'consol'],
+    'sample-fee-before-you-pay-7-checks': ['sampletable', 'samplerack', 'swatches'],
     'how-to-start-sleepwear-brand-gulf-china-2026': ['swatches', 'floral', 'fabricwall'],
     'landed-cost-china-to-gulf-explained': ['cartons', 'warehouse', 'consol'],
     'how-to-find-a-reliable-sourcing-agent-in-china': ['market', 'packing', 'container'],
