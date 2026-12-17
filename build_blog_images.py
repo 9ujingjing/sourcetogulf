@@ -76,6 +76,7 @@ MAP = {
     'air-vs-sea-freight-china-gcc-small-buyer': ['cartons', 'container', 'consol'],
     'saber-2026-saudi-buyers-playbook': ['labels', 'barcode', 'certs'],
     'china-gcc-fta-lower-import-duty': ['container', 'cartons'],
+    'china-gcc-fta-coo-certificate-of-origin-how-to-claim': ['certs', 'cartons', 'labels'],
     'source-products-tiktok-shop-saudi-no-container': ['samplerack', 'parcels', 'livestream'],
     'skincare-private-label-china-to-saudi-uae': ['labelprint', 'printpress', 'ledmask'],
     'gulf-trends-2026-china-sourcing': ['rings', 'earrings', 'jeweltable'],

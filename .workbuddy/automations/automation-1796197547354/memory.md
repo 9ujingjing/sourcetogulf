@@ -18,3 +18,13 @@
 - 关键事实：今天→海运安全开船(约1/15)=31 天、→站点口径 Ramadan(2/18)=65 天、→春节(2/6)=53 天、→Eid(3/20)=95 天；春节 2027 比 2026 早 11 天（theblsco/unioncargo/sorvatrade 多源）；海运25-35天、空运7-10天、5% duty on CIF（llms.txt 同源）
 - ⚠️ 日期口径处理：外部天文历(Umm al-Qura/zakiego)预测 Ramadan 2/7-8、Eid 3/9，与站点 llms.txt 口径(2/18、3/20)差约 10 天。按自动化规则以 llms.txt 为准，正文/FAQ 客观说明"官方观月为准、按更早估算建计划"，未改站点既有口径
 - 教训：阿语字段曾混入 "الأEarlier"、"Shحن" 两处拉丁词（机翻腔），构建前用正则扫拉丁字母捕获并修正——以后阿语字段写完必做此自检
+
+## 2026-12-16
+- 主题：样品全流程——付样品费前该确认的 7 件事（队列第 1 条，实操/信任类）
+- 产出：blog_posts/2026-12-16-sample-fee-before-you-pay-7-checks.py → blog/+ar/blog/ 同名页
+- build_daily_blog.py 一次通过（EN 约 72KB / AR 约 69KB，9808 阿语字符，FAQ 5/5）；自检无红线/无乱码
+- build_blog_images.py MAP 加一行：该 slug → sampletable/samplerack/swatches 三张自有实拍
+- deploy.sh 成功，GitHub Pages built；EN/AR 线上 HTTP 200；IndexNow 200（6 URL）；Bing API 提交 2/2
+- 台账已标 [done 2026-12-16]；下一主题：中国-海湾 FTA 产地证（COO）实操
+- 关键事实：Alibaba.com 2026-11-02 批发指南建议买家书面确认样品费能否抵首单（经 Koala Global 转述）；抵扣三要素=抵哪张单/哪笔费用(制作费 vs 快递费)/哪个币种；Golden sample 封样规范（SizeMarker/CindySourcing：双方签字+日期+实测尺寸公差+版本号+多角度照片+保留至停产）；两件样看离散（StartMade）；UAE courier de minimis≤AED1000(~US$273,仅个人非商业)、2025-01-01 起 GCC 12 位 HS（FreightAmigo）；站点口径 $125/AED459 全额抵扣、样品+设计费抵首单、70/30、报价 1 周、from 10pcs、空运 7-10天（llms.txt）
+- 教训复用：阿语字段写完仍混入 "tell"/"mientras" 两处拉丁词，构建前正则扫描（白名单 SourceToGulf/LCL/HS/CIF/DDP/AED/SKU/数字实体）成功捕获并修正——该自检已固化为必做步骤，两次都靠它拦下机翻腔
