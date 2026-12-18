@@ -28,3 +28,15 @@
 - 台账已标 [done 2026-12-16]；下一主题：中国-海湾 FTA 产地证（COO）实操
 - 关键事实：Alibaba.com 2026-11-02 批发指南建议买家书面确认样品费能否抵首单（经 Koala Global 转述）；抵扣三要素=抵哪张单/哪笔费用(制作费 vs 快递费)/哪个币种；Golden sample 封样规范（SizeMarker/CindySourcing：双方签字+日期+实测尺寸公差+版本号+多角度照片+保留至停产）；两件样看离散（StartMade）；UAE courier de minimis≤AED1000(~US$273,仅个人非商业)、2025-01-01 起 GCC 12 位 HS（FreightAmigo）；站点口径 $125/AED459 全额抵扣、样品+设计费抵首单、70/30、报价 1 周、from 10pcs、空运 7-10天（llms.txt）
 - 教训复用：阿语字段写完仍混入 "tell"/"mientras" 两处拉丁词，构建前正则扫描（白名单 SourceToGulf/LCL/HS/CIF/DDP/AED/SKU/数字实体）成功捕获并修正——该自检已固化为必做步骤，两次都靠它拦下机翻腔
+
+## 2026-12-17
+- 主题：中国-海湾 FTA 产地证（COO）实操——1420 个税号怎么查、怎么省 7.4 个点（队列第 1 条，合规/实操类）
+- 产出：blog_posts/2026-12-17-china-gcc-fta-coo-certificate-of-origin-how-to-claim.py → blog/+ar/blog/ 同名页
+- build_daily_blog.py 一次通过（EN 77794B / AR 74147B，12101 阿语字符，FAQ 5/5）；自检无红线/无乱码；8 section EN/AR 对齐、4 内链全部存在
+- build_blog_images.py MAP 加一行：该 slug → certs/cartons/labels 三张自有实拍；EN og:image 已换成 factory-certificates.jpg
+- deploy.sh 成功，GitHub Pages built；EN/AR 线上 HTTP 200；IndexNow 200（6 URL）；Bing API 提交 2/2
+- 台账已标 [done 2026-12-17]；下一主题：阿拉伯语标签怎么做才不卡海关
+- 关键事实：站点口径优先——FTA 框架 2025-07 签署+临时适用、1420 HS 码平均降 7.4 点、7.4 为均值非统一税率、无 COO 按 GCC 5% CET on CIF（llms.txt + 已发布 fta 文 + ESTREL 2026-03-28 独立印证）；覆盖 HS33/85/84；签证机构=海关+CCPIT（海关总署令270号 2024-09 起，2 工作日审核，装运前/时申请，证书存 3 年）；RVC=(FOB−非原产材料)/FOB；贴标/换包装不取得原产资格（GCC 海关联盟口径）
+- ⚠️ 口径冲突处理：外部多源（CGTN/中国日报 2025-12、chenxincargo/almuhannad）称 FTA 仍在谈判未签署，与站点 llms.txt「2025-07 已签+临时适用」冲突。按自动化规则以 llms.txt 为准，正文加「check your destination customs current implementation notice」兜底，未改站点口径
+- 教训复用：阿语草稿又混入 "many"/"adr" 两处拉丁词（另修 "المتى"→"متى" 拼写），构建前正则扫描成功捕获——该自检第三次拦下机翻腔，务必保留
+- 注意：AR 页 og:image 全站惯例为 og-default.jpg（build_blog_images.py 只处理 EN blog/ 不处理 ar/blog/），非本次回归，未改共享配图架构
